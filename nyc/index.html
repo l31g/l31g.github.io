@@ -690,10 +690,21 @@
       font-size: 0.8rem;
       line-height: 1.45;
       color: #f3f5fc;
-      max-width: 255px;
-      padding: 2px 2px 4px;
+      background: #141728;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      max-width: 270px;
+      padding: 10px 12px;
     }
-    .mk-callout-sub { color: #a7b0cc; font-size: 0.75rem; margin-bottom: 5px; }
+    .mk-callout-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+    .mk-callout-sub { color: #a7b0cc; font-size: 0.75rem; margin-bottom: 6px; }
     .mk-callout-links {
       display: flex;
       gap: 6px;
@@ -1630,6 +1641,7 @@
         if (d.isAnchor) {
           const a = d.anchor;
           wrap.innerHTML = `
+            <div class="mk-callout-title">${a.name}</div>
             <div class="mk-callout-sub">${a.neighborhood} · ${a.address}</div>
             <div>${a.note}</div>
             <div class="mk-callout-links">
@@ -1650,6 +1662,7 @@
           : '';
 
         wrap.innerHTML = `
+          <div class="mk-callout-title">${v.name}</div>
           <div class="mk-callout-sub">${v.neighborhood} · ${v.address}</div>
           ${recLine}
           ${evLine}
@@ -1680,6 +1693,7 @@
           const el = document.createElement('div');
           el.className = 'pin-dot';
           el.style.background = COLORS[v.category];
+          el.title = v.name;
           return el;
         },
         {
@@ -1702,6 +1716,7 @@
           const el = document.createElement('div');
           el.className = a.type === 'hotel' ? 'pin-hotel' : 'pin-anchor';
           el.textContent = a.label;
+          el.title = a.name;
           return el;
         },
         {
