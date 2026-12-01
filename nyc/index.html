@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <title>NYC Weekend Nightlife · Dec 4–5, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #08090f;
+      --surface: #111320;
+      --surface-2: #181b2e;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #f3f5fc;
+      --muted: #9ea6c2;
+      --reggaeton: #ff3e7f;
+      --hiphop: #22d3ee;
+      --lounge: #f5b942;
+      --anchor: #34d399;
+      --warmup: #a78bfa;
+      --warn: #fb923c;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1000px 500px at 15% -5%, rgba(255, 62, 127, 0.14), transparent 65%),
+        radial-gradient(900px 500px at 85% 0%, rgba(34, 211, 238, 0.12), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    /* Top Sticky Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(8, 9, 15, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--reggaeton), var(--hiphop));
+      box-shadow: 0 0 12px var(--reggaeton);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .nav-btn:hover {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .nav-btn.picks-btn {
+      background: linear-gradient(135deg, rgba(255, 62, 127, 0.22), rgba(34, 211, 238, 0.18));
+      border-color: rgba(255, 62, 127, 0.45);
+    }
+
+    /* Hero */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 18px 80px;
+    }
+    .hero {
+      padding: 36px 0 24px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--hiphop);
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.9rem, 4.2vw, 3rem);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      margin: 0;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .hero-meta {
+      margin-top: 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .meta-pill {
+      font-size: 0.82rem;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Day Sections */
+    .day-section {
+      margin-top: 38px;
+      scroll-margin-top: 76px;
+    }
+    .day-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .day-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      margin: 0 0 4px;
+      letter-spacing: -0.02em;
+    }
+    .day-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Anchors Timeline Bar */
+    .anchor-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .anchor-card {
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.12), rgba(17, 19, 32, 0.95));
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+    .anchor-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .anchor-step {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #062116;
+      background: var(--anchor);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .anchor-card h3 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .anchor-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .anchor-card .callout {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: #fde68a;
+      background: rgba(245, 185, 66, 0.12);
+      border: 1px solid rgba(245, 185, 66, 0.25);
+      padding: 6px 9px;
+      border-radius: 8px;
+    }
+
+    /* Map Card */
+    .map-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .map-canvas {
+      width: 100%;
+      height: 410px;
+      background: #0d101b;
+    }
+    @media (max-width: 640px) {
+      .map-canvas { height: 330px; }
+    }
+    .map-legend {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 11px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .legend-items {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+    }
+    .reset-map-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .reset-map-btn:hover { background: rgba(255, 255, 255, 0.12); }
+
+    /* Filters */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .filter-pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .filter-pill.active {
+      color: #fff;
+      background: var(--surface-2);
+      border-color: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+    }
+    .count-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Venue Grid */
+    .venue-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .venue-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+      position: relative;
+    }
+    .venue-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .venue-card.highlighted {
+      border-color: var(--hiphop);
+      box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.35), var(--shadow);
+    }
+    .venue-card.picked {
+      border-color: rgba(255, 62, 127, 0.6);
+      background: linear-gradient(180deg, rgba(255, 62, 127, 0.08), var(--surface) 45%);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .venue-title {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.25;
+    }
+    .venue-loc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .heart-btn {
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+    }
+    .heart-btn:hover {
+      border-color: rgba(255, 62, 127, 0.5);
+      color: var(--text);
+    }
+    .heart-btn.active {
+      background: rgba(255, 62, 127, 0.22);
+      border-color: var(--reggaeton);
+      color: #ffd6e5;
+    }
+
+    .badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .badge.reggaeton { background: rgba(255, 62, 127, 0.15); color: #ff8fb5; border-color: rgba(255, 62, 127, 0.35); }
+    .badge.hiphop { background: rgba(34, 211, 238, 0.14); color: #7ee9fa; border-color: rgba(34, 211, 238, 0.32); }
+    .badge.lounge { background: rgba(245, 185, 66, 0.14); color: #fcd683; border-color: rgba(245, 185, 66, 0.32); }
+    .badge.warmup { background: rgba(167, 139, 250, 0.16); color: #d1c1ff; border-color: rgba(167, 139, 250, 0.36); }
+    .badge.special { background: rgba(52, 211, 153, 0.14); color: #7ef0c4; border-color: rgba(52, 211, 153, 0.34); }
+    .badge.warn { background: rgba(251, 146, 60, 0.16); color: #fdba74; border-color: rgba(251, 146, 60, 0.4); }
+    .badge.rec { background: rgba(255, 255, 255, 0.1); color: #fff; border-color: rgba(255, 255, 255, 0.3); }
+
+    .event-banner {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--reggaeton);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    .event-banner.hiphop { border-left-color: var(--hiphop); }
+    .event-banner.lounge { border-left-color: var(--lounge); }
+    .event-banner.warmup { border-left-color: var(--warmup); }
+
+    .card-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      color: #d6dbee;
+    }
+    .card-details {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .card-details strong { color: var(--text); font-weight: 600; }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .action-btn {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-color: var(--border-strong);
+    }
+    .action-btn.primary {
+      background: rgba(34, 211, 238, 0.14);
+      border-color: rgba(34, 211, 238, 0.35);
+      color: #a5f3fc;
+    }
+
+    /* Logistics Section */
+    .logistics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .info-box h3 {
+      margin: 0 0 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+    }
+    .info-box p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Picks Drawer / Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 5, 10, 0.75);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 560px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .modal-head h3 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+    }
+    .close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .picks-group { margin-bottom: 16px; }
+    .picks-group h4 {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--hiphop);
+    }
+    .picks-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .picks-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+    }
+    .remove-pick {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .remove-pick:hover { color: var(--reggaeton); }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .btn-gradient {
+      flex: 1;
+      min-width: 180px;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--reggaeton), #7c3aed);
+      cursor: pointer;
+    }
+    .btn-secondary {
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-weight: 600;
+      font-size: 0.86rem;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+      cursor: pointer;
+    }
+    .toast {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--anchor);
+      min-height: 1.2em;
+    }
+
+    /* MapKit JS Dark Callout & Setup Overlay */
+    .map-canvas {
+      position: relative;
+    }
+    .map-overlay-msg {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      background:
+        radial-gradient(600px 280px at 50% 20%, rgba(34, 211, 238, 0.12), transparent 70%),
+        #0d101b;
+      z-index: 10;
+      gap: 10px;
+    }
+    .map-overlay-msg h4 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+    .map-overlay-msg p {
+      margin: 0;
+      max-width: 460px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .map-overlay-msg code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #a5f3fc;
+      font-size: 0.8rem;
+    }
+    .token-test-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 4px;
+      width: 100%;
+      max-width: 440px;
+    }
+    .token-input {
+      flex: 1;
+      min-width: 210px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      padding: 8px 11px;
+      color: var(--text);
+      font-size: 0.8rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .mk-callout {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.8rem;
+      line-height: 1.45;
+      color: #f3f5fc;
+      max-width: 255px;
+      padding: 2px 2px 4px;
+    }
+    .mk-callout-sub { color: #a7b0cc; font-size: 0.75rem; margin-bottom: 5px; }
+    .mk-callout-links {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    .mk-callout-btn {
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      cursor: pointer;
+    }
+    .mk-callout-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+    /* Custom Marker Icons */
+    .pin-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .pin-dot:hover { transform: scale(1.2); }
+    .pin-anchor {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2.5px solid #ffffff;
+      background: #10b981;
+      color: #041b12;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 0 14px rgba(52, 211, 153, 0.65);
+    }
+    .pin-hotel {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 2px solid #ffffff;
+      background: #f5b942;
+      color: #1c1200;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 0 14px rgba(245, 185, 66, 0.65);
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 18px 42px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        NYC Weekend · Dec 4–5
+      </div>
+      <nav class="nav-links">
+        <a class="nav-btn" href="#friday">Friday, Dec 4</a>
+        <a class="nav-btn" href="#saturday">Saturday, Dec 5</a>
+        <a class="nav-btn" href="#logistics">Logistics</a>
+        <button class="nav-btn picks-btn" id="openPicksBtn" type="button">❤️ My Picks (<span id="picksCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Dec 4–5, 2026 · Interactive 2-Day Guide</div>
+      <h1>NYC Party &amp; Dancing Map</h1>
+      <p>
+        Curated for a 25+/30+ crowd into <strong>reggaeton, dembow, hip-hop, and Top 40</strong>.
+        Each night has its own interactive map—filter by vibe, tap any spot to locate it, and ❤️ your favorites to copy your votes straight back to the group chat.
+      </p>
+      <div class="hero-meta">
+        <span class="meta-pill">🏨 Base: Midtown East (Near Grand Central)</span>
+        <span class="meta-pill">🗓️ Separate Map Per Day</span>
+        <span class="meta-pill">🚕 Cab/Uber Friendly Late Night</span>
+        <span class="meta-pill">❤️ Tap Hearts to Vote &amp; Share</span>
+      </div>
+    </section>
+
+    <!-- ==================== FRIDAY SECTION ==================== -->
+    <section class="day-section" id="friday">
+      <div class="day-header">
+        <div>
+          <h2>Friday, December 4</h2>
+          <p class="day-sub">Anchored in DUMBO (7–10 PM) → South Williamsburg (~10:15 PM–1 AM) → Late-night pivot (12–4 AM)</p>
+        </div>
+      </div>
+
+      <div class="anchor-strip">
+        <div class="anchor-card">
+          <div class="anchor-top">
+            <span class="anchor-step">Stop 1 · 7:00–10:00 PM</span>
+            <button class="action-btn" type="button" onclick="focusAnchor('fri', 'the-rat')">📍 Map</button>
+          </div>
+          <h3>The Rat NYC — The Battle of the Titty</h3>
+          <p>68-117 Jay St, DUMBO (F train to York St). Comedy + Rage Against the Machine cover band benefit. Doors 6:30 PM.</p>
+          <div class="card-actions">
+            <a class="action-btn primary" href="https://www.simpletix.com/e/the-battle-of-the-titty-a-comedy-rock-bene-tickets-300854" target="_blank" rel="noopener">Event Page ↗</a>
+            <a class="action-btn" href="https://maps.apple.com/?q=The+Rat+NYC&ll=40.70285,-73.98683&address=68+Jay+St,Brooklyn,NY+11201" target="_blank" rel="noopener">Apple Maps ↗</a>
+            <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=The+Rat+NYC+68+Jay+St+Brooklyn+NY+11201" target="_blank" rel="noopener">Google Maps ↗</a>
+          </div>
+        </div>
+
+        <div class="anchor-card">
+          <div class="anchor-top">
+            <span class="anchor-step">Stop 2 · ~10:15 PM–1:00 AM</span>
+            <button class="action-btn" type="button" onclick="focusAnchor('fri', 'kinda-nice')">📍 Map</button>
+          </div>
+          <h3>Kinda Nice &amp; Shenanigans (Friend’s Bar)</h3>
+          <p>168 Borinquen Pl, South Williamsburg (~10–12 min Uber from DUMBO). Cocktail bar upstairs + basement dive-dance bar (2000s hits &amp; disco, $5 Medalla Lites).</p>
+          <div class="callout">⏰ Hours heads-up: Kinda Nice closes at <strong>12:00 AM</strong>; Shenanigans basement closes at <strong>1:00 AM</strong>—great launchpad before pivoting to a 4 AM spot.</div>
+          <div class="card-actions">
+            <a class="action-btn primary" href="https://www.kindanicebk.com/shenanigans" target="_blank" rel="noopener">Menu &amp; Hours ↗</a>
+            <a class="action-btn" href="https://maps.apple.com/?q=Kinda+Nice&ll=40.71066,-73.95332&address=168+Borinquen+Pl,Brooklyn,NY+11211" target="_blank" rel="noopener">Apple Maps ↗</a>
+            <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=Kinda+Nice+168+Borinquen+Pl+Brooklyn+NY+11211" target="_blank" rel="noopener">Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-shell">
+        <div id="map-fri" class="map-canvas"></div>
+        <div class="map-legend">
+          <div class="legend-items">
+            <span class="legend-item"><span class="dot" style="background: var(--lounge); border-radius: 4px;"></span>Hotel Base</span>
+            <span class="legend-item"><span class="dot" style="background: var(--anchor);"></span>Fri Anchors (1 → 2)</span>
+            <span class="legend-item"><span class="dot" style="background: var(--reggaeton);"></span>Reggaeton / Dembow / Latin</span>
+            <span class="legend-item"><span class="dot" style="background: var(--hiphop);"></span>Hip-Hop / Top 40</span>
+            <span class="legend-item"><span class="dot" style="background: var(--lounge);"></span>30s+ Lounges</span>
+          </div>
+          <button class="reset-map-btn" type="button" onclick="fitDayMap('fri')">Reset Friday Map</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" data-day="fri">
+          <button class="filter-pill active" data-filter="all" type="button">All Friday</button>
+          <button class="filter-pill" data-filter="reggaeton" type="button">🔥 Reggaeton / Dembow</button>
+          <button class="filter-pill" data-filter="hiphop" type="button">🎧 Hip-Hop / Top 40</button>
+          <button class="filter-pill" data-filter="lounge" type="button">🍸 30s+ Lounges</button>
+          <button class="filter-pill" data-filter="williamsburg" type="button">🌉 Near Kinda Nice</button>
+        </div>
+        <div class="count-label" id="count-fri"></div>
+      </div>
+
+      <div class="venue-grid" id="grid-fri"></div>
+    </section>
+
+    <!-- ==================== SATURDAY SECTION ==================== -->
+    <section class="day-section" id="saturday">
+      <div class="day-header">
+        <div>
+          <h2>Saturday, December 5</h2>
+          <p class="day-sub">Wide open from Midtown East — Hell’s Kitchen cluster, LES/Bowery, SoHo/Chelsea, NoMad, or Williamsburg</p>
+        </div>
+      </div>
+
+      <div class="map-shell">
+        <div id="map-sat" class="map-canvas"></div>
+        <div class="map-legend">
+          <div class="legend-items">
+            <span class="legend-item"><span class="dot" style="background: var(--lounge); border-radius: 4px;"></span>Hotel Base</span>
+            <span class="legend-item"><span class="dot" style="background: var(--reggaeton);"></span>Reggaeton / Dembow / Latin</span>
+            <span class="legend-item"><span class="dot" style="background: var(--hiphop);"></span>Hip-Hop / Top 40</span>
+            <span class="legend-item"><span class="dot" style="background: var(--lounge);"></span>30s+ Lounges</span>
+            <span class="legend-item"><span class="dot" style="background: var(--warmup);"></span>Early Warm-Up (5–10 PM)</span>
+          </div>
+          <button class="reset-map-btn" type="button" onclick="fitDayMap('sat')">Reset Saturday Map</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" data-day="sat">
+          <button class="filter-pill active" data-filter="all" type="button">All Saturday</button>
+          <button class="filter-pill" data-filter="reggaeton" type="button">🔥 Reggaeton / Dembow</button>
+          <button class="filter-pill" data-filter="hiphop" type="button">🎧 Hip-Hop / Top 40</button>
+          <button class="filter-pill" data-filter="lounge" type="button">🍸 30s+ Lounges</button>
+          <button class="filter-pill" data-filter="warmup" type="button">🕺 Early Warm-Up (5–10 PM)</button>
+        </div>
+        <div class="count-label" id="count-sat"></div>
+      </div>
+
+      <div class="venue-grid" id="grid-sat"></div>
+    </section>
+
+    <!-- ==================== LOGISTICS ==================== -->
+    <section class="day-section" id="logistics">
+      <div class="day-header">
+        <div>
+          <h2>Weekend Logistics &amp; Door Tips</h2>
+          <p class="day-sub">Quick rules of thumb for 3 guys going out in NYC in December</p>
+        </div>
+      </div>
+      <div class="logistics-grid">
+        <div class="info-box">
+          <h3>🎟️ Advance Tickets &amp; Tables</h3>
+          <p>Buy online tickets/RSVPs ahead for <strong>Félix, Copacabana, Out of Ordinary, San Antonios, NEXO, Harbor, or Loosie’s</strong>—it saves $15–$30/person at the door and avoids all-male entry friction. Reserve ahead on Resy/venue sites for <strong>The Seville, Soho Grand Club Room, Cantina Rooftop, or Obvio</strong>.</p>
+        </div>
+        <div class="info-box">
+          <h3>👟 Dress Code &amp; IDs</h3>
+          <p>Stick to clean nightlife attire: dark jeans/trousers, nice shirt or sweater, clean sneakers or boots. <strong>No hoodies, jerseys, sweatpants, athletic wear, or Timberlands</strong> at dress-code spots (Katra requires collared shirts + dark sneakers). Bring <strong>physical IDs/passports</strong>—no phone photos.</p>
+        </div>
+        <div class="info-box">
+          <h3>🧥 Coat Check &amp; Winter Rooftops</h3>
+          <p>Budget <strong>$5–$10/coat</strong> (keep a little cash handy) so you’re not stuck holding winter jackets on a packed floor. Both <strong>Cantina Rooftop</strong> and <strong>Harbor NYC</strong> have heated retractable glass roofs for December.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Picks Modal -->
+  <div class="modal-backdrop" id="picksModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="picksModalTitle">
+      <div class="modal-head">
+        <h3 id="picksModalTitle">❤️ Your Weekend Shortlist</h3>
+        <button class="close-btn" id="closePicksBtn" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="picks-group">
+        <h4>Friday, Dec 4</h4>
+        <ul class="picks-list" id="picksListFri"></ul>
+      </div>
+      <div class="picks-group">
+        <h4>Saturday, Dec 5</h4>
+        <ul class="picks-list" id="picksListSat"></ul>
+      </div>
+      <div class="modal-actions">
+        <button class="btn-gradient" id="copyPicksBtn" type="button">📋 Copy Picks for Group Chat</button>
+        <button class="btn-secondary" id="copyShareUrlBtn" type="button">🔗 Copy Link</button>
+        <button class="btn-secondary" id="clearPicksBtn" type="button">Clear</button>
+      </div>
+      <div class="toast" id="modalToast"></div>
+    </div>
+  </div>
+
+  <footer>
+    NYC Weekend Nightlife Map · Dec 4–5, 2026 · Powered by Apple MapKit JS
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 🔑 APPLE MAPKIT JS TOKEN (from developer.apple.com -> Maps -> Tokens)
+    // Paste your MapKit JS JWT below before pushing to GitHub Pages.
+    // Tip: You can also test locally without editing via ?token=YOUR_JWT
+    // =========================================================================
+    const APPLE_MAPKIT_TOKEN = "eyJraWQiOiJZOTlMUFY0SzgyIiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJpc3MiOiJENENMMzQ2V0ZUIiwiaWF0IjoxNzk2MTY4NTMzLCJvcmlnaW4iOiJ3d3cubDMxZy5jb20iLCJzY29wZSI6Im1hcGtpdF9qcyIsImV4cCI6MTc5ODc2MDUzM30.rCppx-KwnEzliWVXUAfMu8Lixqv5WUls8aXG74RF7g50T_xLe3JbHDFgDUrW5I9YuY3DzlYKq3OGAeWVcHA0DA";
+
+    const COLORS = {
+      reggaeton: '#ff3e7f',
+      hiphop: '#22d3ee',
+      lounge: '#f5b942',
+      warmup: '#a78bfa',
+      anchor: '#34d399'
+    };
+
+    const ANCHORS = {
+      hotel: {
+        id: 'hotel',
+        name: 'Home Base — Midtown East',
+        neighborhood: 'Midtown East (Near Grand Central)',
+        address: 'E 53rd St & 3rd Ave, New York, NY 10022',
+        coords: [40.75759, -73.96976],
+        label: 'H',
+        type: 'hotel',
+        note: 'Home base for the weekend (~10 min to Midtown/NoMad/Hell’s Kitchen, ~15–20 min to LES/SoHo, ~20–25 min Uber from Williamsburg).'
+      },
+      'the-rat': {
+        id: 'the-rat',
+        name: 'The Rat NYC — The Battle of the Titty',
+        neighborhood: 'DUMBO, Brooklyn',
+        address: '68-117 Jay St, Brooklyn, NY 11201',
+        coords: [40.70285, -73.98683],
+        label: '1',
+        type: 'anchor',
+        note: 'Friday Anchor #1 · 7:00–10:00 PM (doors 6:30 PM). Comedy + rock benefit show.'
+      },
+      'kinda-nice': {
+        id: 'kinda-nice',
+        name: 'Kinda Nice & Shenanigans',
+        neighborhood: 'South Williamsburg, Brooklyn',
+        address: '168 Borinquen Pl, Brooklyn, NY 11211',
+        coords: [40.71066, -73.95332],
+        label: '2',
+        type: 'anchor',
+        note: 'Friday Anchor #2 · ~10–12 min Uber from DUMBO. Upstairs closes 12:00 AM; Shenanigans basement (2000s/disco) closes 1:00 AM.'
+      }
+    };
+
+    const VENUES = [
+      {
+        id: 'bembe',
+        name: 'Bembe',
+        neighborhood: 'South Williamsburg, BK',
+        address: '81 S 6th St, Brooklyn, NY 11249',
+        coords: [40.71105, -73.96519],
+        days: ['fri', 'sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton', 'williamsburg'],
+        friDistance: '10-min walk / 4-min Uber from Kinda Nice',
+        satDistance: '~20–25 min Uber from Midtown East',
+        hours: 'Fri & Sat · 9 PM – 4 AM',
+        crowd: 'Late-20s to 30s+',
+        music: 'Reggaeton, dembow, hip-hop, dancehall, Afrobeats + live percussionist',
+        desc: 'Packed, sweaty, zero-pretension dancefloor—closest regular NYC match to La Pollera Colora’s pure dancing energy.',
+        door: 'Walk-in friendly · ~$15 cover · gets shoulder-to-shoulder after midnight',
+        url: 'https://bembe.us',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'republic',
+        name: 'Republic Latin Fusion',
+        neighborhood: 'Williamsburg, BK',
+        address: '181 N 10th St, Brooklyn, NY 11211',
+        coords: [40.71897, -73.95490],
+        days: ['fri'],
+        category: 'reggaeton',
+        tags: ['reggaeton', 'williamsburg'],
+        friDistance: '5–8 min Uber from Kinda Nice',
+        hours: 'Fri · Till 4 AM',
+        crowd: 'Mid-20s to 30s+',
+        music: 'Reggaeton, Latin hits, hip-hop',
+        desc: 'Much larger Williamsburg Latin/reggaeton room—handy nearby backup if Bembe is packed to capacity.',
+        door: 'Ticketed / cover at door',
+        url: 'https://www.opentable.com/r/republic-latin-fusion-brooklyn',
+        urlLabel: 'Venue Info'
+      },
+      {
+        id: 'felix',
+        name: 'Félix',
+        neighborhood: 'SoHo',
+        address: '340 W Broadway, New York, NY 10013',
+        coords: [40.72258, -74.00373],
+        days: ['fri'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~12–15 min Uber from Kinda Nice',
+        hours: 'Fri Dec 4 · 11 PM – 4 AM',
+        crowd: 'Late-20s to early-40s (dressed-up international SoHo crowd)',
+        eventByDay: { fri: 'Friday-Only: LATIN PARTY | Félix (11 PM – 4 AM)' },
+        music: 'Reggaeton, dembow, Latin pop',
+        desc: 'French bistro by day that turns into a high-energy Friday-only Latin party. Skip dinner and go straight for the 11 PM party.',
+        door: 'Advance Posh tickets required (~$25–$30; everyone needs a ticket or table)',
+        url: 'https://posh.vip/e/latin-party-2026-12-5-9-0',
+        urlLabel: 'Posh Tickets'
+      },
+      {
+        id: 'katra',
+        name: 'Katra Lounge',
+        neighborhood: 'Bowery / LES',
+        address: '217 Bowery, New York, NY 10002',
+        coords: [40.72170, -73.99314],
+        days: ['fri', 'sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton', 'hiphop'],
+        friDistance: '~8–10 min Uber across Williamsburg Bridge',
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Fri & Sat · Till 4 AM',
+        crowd: '25–40+ grown & sexy NYC crowd',
+        eventByDay: { fri: 'Remix Fridays (2 Floors)', sat: 'Saturday Night Party (2 Floors)' },
+        music: 'Main floor: hip-hop, Top 40, Latin, house · Downstairs: reggaeton, Caribbean, reggae, soca',
+        desc: 'Iconic two-floor Moroccan-themed Bowery lounge—great bridge between hip-hop/Top 40 upstairs and reggaeton/Caribbean downstairs.',
+        door: 'Strict men’s dress code: collared shirt/button-up + dark sneakers (no hats, hoodies, or baggy wear)',
+        doorWarn: true,
+        url: 'https://mtsproductions.com/katra-lounge/',
+        urlLabel: 'Events & Info'
+      },
+      {
+        id: 'san-antonios',
+        name: 'San Antonios',
+        neighborhood: 'Lower East Side',
+        address: '247 Eldridge St, New York, NY 10002',
+        coords: [40.72283, -73.98977],
+        days: ['fri', 'sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~7–10 min Uber across Williamsburg Bridge',
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Fri & Sat · 5 PM – 3 AM+',
+        crowd: 'Mid-20s to early-30s (strictly 21+)',
+        eventByDay: {
+          fri: 'Medellín Fridays (Colombian & Reggaeton Party)',
+          sat: 'Reggaeton on Houston ($5 shots, $6 beers, $8 margs, free hot dogs)'
+        },
+        music: 'Reggaeton, perreo, Colombian & Y2K Latin hits',
+        desc: 'Cozy, high-energy neighborhood Latin/reggaeton bar with free hot dogs all night—literally next door to Rumpus Room.',
+        door: 'Grab RSVPs/tickets directly via sanantoniosnyc.com (no Timberlands, sweatpants, or jerseys)',
+        url: 'https://www.sanantoniosnyc.com/',
+        urlLabel: 'Official Site'
+      },
+      {
+        id: 'out-of-ordinary',
+        name: 'Out of Ordinary (formerly Taj)',
+        neighborhood: 'Flatiron',
+        address: '48 W 21st St, New York, NY 10010',
+        coords: [40.74105, -73.99292],
+        days: ['fri'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~15 min Uber from Kinda Nice',
+        hours: 'Fri Dec 4 · 11 PM – 4 AM',
+        crowd: '25–40 Latino crowd',
+        eventByDay: { fri: 'Friday-Only: NUEVAYOL Fridays / Reggaetón Clásico' },
+        music: 'Mixed Latin: reggaetón clásico & dembow blended with salsa, bachata, and merengue',
+        desc: 'Took over the classic Taj Lounge space—great adult crowd, literally next door to Slate NY. Note that the music is mixed across reggaeton/dembow and traditional Latin.',
+        door: 'Buy online GA ($10–$20) to skip the $30–$40 men’s cover at the door',
+        url: 'https://www.eventbrite.com/e/nuevayol-fridays-the-latin-sound-of-nyc-out-of-ordinary-tickets-2003046312441',
+        urlLabel: 'Eventbrite'
+      },
+      {
+        id: 'avenida',
+        name: 'Avenida NYC',
+        neighborhood: 'Midtown (Penn Plaza)',
+        address: '1 Pennsylvania Plaza, New York, NY 10119',
+        coords: [40.75150, -73.99344],
+        days: ['fri'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~18 min Uber from Kinda Nice (~10 min to hotel)',
+        hours: 'Fri Dec 4 · 10 PM – 4 AM',
+        crowd: '25–35+ Midtown crowd',
+        eventByDay: { fri: 'Friday-Only: AVENIDA DE PERREO (Latin Rooftop Party)' },
+        music: 'Reggaeton, perreo, dembow (with some bachata/merengue mixed in)',
+        desc: 'Mexican cantina & rooftop venue right by Penn Station that flips into a weekly Friday reggaeton party.',
+        door: 'Tickets / tables via Iclubnyc; physical 21+ ID required',
+        url: 'https://events.extrachill.com/events/avenida-de-perreo-latin-reggaeton-rooftop-party-at-avenida-nyc',
+        urlLabel: 'Event Details'
+      },
+      {
+        id: 'la-victoria',
+        name: 'La Victoria Social Club',
+        neighborhood: 'Chelsea / Meatpacking',
+        address: '357 W 16th St, New York, NY 10011',
+        coords: [40.74183, -74.00312],
+        days: ['fri', 'sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~15–18 min Uber from Kinda Nice',
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Fri & Sat · 11 PM – 4 AM',
+        crowd: '25–40 upscale Latino club crowd',
+        music: 'Reggaeton, dembow, Latin hits, hip-hop',
+        desc: 'Two-floor tropical-themed Miami-import Latino nightclub in Chelsea/Meatpacking with serious sound and strong bottle/dance energy.',
+        door: 'Selective Chelsea door—dress sharp and get guestlist/tickets or arrive before 11:30 PM',
+        doorWarn: true,
+        url: 'https://lavictorianyc.com',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'copacabana',
+        name: 'Copacabana',
+        neighborhood: 'Hell’s Kitchen',
+        address: '625 W 51st St, New York, NY 10019',
+        coords: [40.76726, -73.99538],
+        days: ['sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        satDistance: '~10–12 min cab from Midtown East (5-min walk to Cantina)',
+        hours: 'Sat Dec 5 · 10:30 PM – 4 AM',
+        crowd: '25–45+ iconic NYC Latino crowd',
+        eventByDay: { sat: 'Saturday-Only: #1 REGGAETON SPACE @ Copa' },
+        music: 'Reggaeton-focused with dembow and some salsa/bachata/merengue mixed in',
+        desc: 'Historic NYC Latin nightclub with a real dancefloor, empanadas at the bar, and an adult crowd where 35 fits right in.',
+        door: 'Advance tickets ~$20–$40; easy pair with Cantina Rooftop 5 min away',
+        url: 'https://www.eventbrite.com/e/1-reggaeton-space-latin-reggaeton-party-copa-tickets-2005346221531',
+        urlLabel: 'Eventbrite'
+      },
+      {
+        id: 'cantina',
+        name: 'Cantina Rooftop',
+        neighborhood: 'Hell’s Kitchen',
+        address: '605 W 48th St, New York, NY 10036',
+        coords: [40.76479, -73.99571],
+        days: ['sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        satDistance: '~10 min cab from Midtown East (5-min walk to Copa, 2 blocks to Harbor)',
+        hours: 'Sat · 5 PM – 3 AM (Heated Glass Roof)',
+        crowd: '25–40 groups & birthdays',
+        eventByDay: { sat: 'Heated Glass Rooftop · Dinner, Margaritas & Live DJ' },
+        music: 'Reggaeton, Latin hits, hip-hop, Top 40',
+        desc: 'All-weather heated retractable glass Mexican rooftop. More table-driven party than open dancefloor—ideal 8:30–11 PM kickoff before Copacabana or Harbor NYC.',
+        door: 'Free online table reservations (no deposit); walk-ins welcome',
+        url: 'https://cantinarooftop.com/',
+        urlLabel: 'Reserve / Menu'
+      },
+      {
+        id: 'nexo',
+        name: 'NEXO NYC',
+        neighborhood: 'Midtown',
+        address: '29 W 36th St, New York, NY 10018',
+        coords: [40.75057, -73.98511],
+        days: ['sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        satDistance: '~10 min cab from Midtown East',
+        hours: 'Sat Dec 5 · 11 PM – 4 AM',
+        crowd: '25–35+ Midtown Latin crowd',
+        eventByDay: { sat: 'Saturday-Only: DISTRICT PERREO (Latin & Reggaeton Party)' },
+        music: 'Reggaeton, perreo, dembow, Latin pop (plus salsa/merengue/rock en español)',
+        desc: 'Multi-level Midtown club (Main Floor, Top Lounge, Speakeasy Bottom Lounge) hosting a dedicated Saturday perreo dance night.',
+        door: 'Advance tickets recommended; smart nightlife attire',
+        url: 'https://nexonewyork.com/',
+        urlLabel: 'Official Site'
+      },
+      {
+        id: 'harbor',
+        name: 'Harbor NYC',
+        neighborhood: 'Hell’s Kitchen',
+        address: '621 W 46th St, New York, NY 10036',
+        coords: [40.76403, -73.99757],
+        days: ['sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        satDistance: '~12 min cab from Midtown East (2 blocks from Cantina)',
+        hours: 'Sat Dec 5 · 11 PM – 4 AM (Heated Glass Roof)',
+        crowd: '25–35+ upscale Manhattan crowd',
+        eventByDay: { sat: 'Saturday-Only: Good Life Saturdays (Hip-Hop & R&B)' },
+        music: 'Hip-hop & R&B',
+        desc: 'Heated retractable glass rooftop club overlooking the Hudson River—great hip-hop/R&B option right next to Cantina Rooftop and Copacabana.',
+        door: 'Upscale dress code; grab advance tickets/guestlist to avoid door friction',
+        url: 'https://mtsproductions.com/event/good-life-saturdays-harbor-nyc-saturday-december-5th/',
+        urlLabel: 'Tickets & Info'
+      },
+      {
+        id: 'slate',
+        name: 'Slate NY',
+        neighborhood: 'Flatiron',
+        address: '54 W 21st St, New York, NY 10010',
+        coords: [40.74118, -73.99352],
+        days: ['fri', 'sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        friDistance: '~15 min Uber from Kinda Nice (next door to Out of Ordinary)',
+        satDistance: '~12 min cab from Midtown East',
+        hours: 'Fri & Sat · 10 PM – 4 AM',
+        crowd: '25–35 mixed Manhattan crowd',
+        eventByDay: { fri: 'Slate Fridays (Hip-Hop, Top 40 & Party Hits)' },
+        music: 'Hip-hop, Top 40, party hits',
+        desc: 'Massive multi-level Flatiron venue (giant indoor slide & games upstairs, full club floor downstairs). Literally next door to Out of Ordinary.',
+        door: 'Tickets via Posh / door; 21+ with physical ID',
+        url: 'https://posh.vip/e/slate-fridays-124',
+        urlLabel: 'Posh Tickets'
+      },
+      {
+        id: 'loosies',
+        name: 'Loosie’s (Moxy LES)',
+        neighborhood: 'Bowery / LES',
+        address: '145 Bowery, New York, NY 10002',
+        coords: [40.71907, -73.99414],
+        days: ['sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Sat Dec 5 · 11 PM – 4 AM',
+        crowd: 'Mid-20s to mid-30s downtown crowd',
+        eventByDay: { sat: 'Saturday-Only Underground Hip-Hop & R&B Club' },
+        music: 'Hip-hop, R&B, open format',
+        desc: 'Raw-concrete subterranean club underneath the Moxy Bowery with an exploded disco ball and one of the best sound systems downtown.',
+        door: 'Upscale nightlife attire; GA tickets or tables via Dream Hospitality',
+        url: 'https://www.dreamhospitalitygroup.com/loosies',
+        urlLabel: 'Tickets & Info'
+      },
+      {
+        id: 'rumpus',
+        name: 'Rumpus Room',
+        neighborhood: 'Lower East Side',
+        address: '249 Eldridge St, New York, NY 10002',
+        coords: [40.72304, -73.98932],
+        days: ['fri', 'sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        friDistance: '~7–10 min Uber from Kinda Nice (next door to San Antonios)',
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Fri & Sat · 10 PM – 4 AM',
+        crowd: 'Late-20s to 30s',
+        music: 'Hip-hop, throwbacks, disco/boogie, current hits',
+        desc: 'Small, dark, vintage-styled LES dance club right next door to San Antonios—very close to old-school Happy Ending’s intimate lounge-club feel.',
+        door: 'Casual chic; easier than hotel clubs, arrive before peak rush if walking in'
+      },
+      {
+        id: 'solas',
+        name: 'Solas',
+        neighborhood: 'East Village',
+        address: '232 E 9th St, New York, NY 10003',
+        coords: [40.72938, -73.98810],
+        days: ['fri', 'sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        friDistance: '~12 min Uber from Kinda Nice',
+        satDistance: '~12 min cab from Midtown East',
+        hours: 'Fri & Sat · 4 PM – 4 AM',
+        crowd: 'Late-20s to late-30s',
+        music: 'Hip-hop, Top 40, Latin mix (upstairs DJ)',
+        desc: 'Unpretentious two-level East Village staple with a dance lounge upstairs—zero velvet-rope drama and super comfortable for mid-30s.',
+        door: 'Easy walk-in door, low/no pretension',
+        url: 'https://solasbar.com',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'blind-barber',
+        name: 'Blind Barber',
+        neighborhood: 'East Village',
+        address: '339 E 10th St, New York, NY 10009',
+        coords: [40.72714, -73.98017],
+        days: ['fri', 'sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        friDistance: '~10–12 min Uber from Kinda Nice',
+        satDistance: '~12 min cab from Midtown East',
+        hours: 'Fri & Sat · Late',
+        crowd: 'Mid-20s to mid-30s young professionals',
+        music: 'Old-school hip-hop, 2000s throwbacks, current hits',
+        desc: 'Real working barbershop hiding a packed backroom speakeasy dance bar with great cocktails and throwback hip-hop DJs.',
+        door: 'Walk-in; lines build after 11:30 PM on weekends'
+      },
+      {
+        id: 'home-sweet-home',
+        name: 'Home Sweet Home',
+        neighborhood: 'Lower East Side',
+        address: '131 Chrystie St, New York, NY 10002',
+        coords: [40.71951, -73.99354],
+        days: ['sat'],
+        category: 'hiphop',
+        tags: ['hiphop'],
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Fri & Sat · Till 4 AM',
+        crowd: 'Mixed 25–35+ downtown crowd',
+        music: 'Rotating nightly DJs (throwbacks, disco, hip-hop, indie/punk)',
+        desc: 'The classic dark, sweaty Chrystie St basement dive-dance bar with taxidermy and zero attitude. Check their IG/door that night for the DJ genre.',
+        door: 'Small cover at the door; zero dress-code stress',
+        url: 'https://homesweethomethebar.com/',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'club-room',
+        name: 'Club Room at Soho Grand',
+        neighborhood: 'SoHo',
+        address: '310 W Broadway, New York, NY 10013',
+        coords: [40.72200, -74.00436],
+        days: ['fri', 'sat'],
+        category: 'lounge',
+        tags: ['lounge', 'hiphop'],
+        recommendedBy: 'Alejandro',
+        friDistance: '~12–15 min Uber from Kinda Nice (half a block from Félix)',
+        satDistance: '~15–18 min cab from Midtown East',
+        hours: 'Fri & Sat · Doors 6 PM (Live Jazz 7:30–10 PM → DJs 10 PM+)',
+        crowd: '30s–40s+ polished SoHo crowd',
+        music: 'Live jazz early → classic hip-hop (Biggie/90s), rock/funk/disco throwbacks & dance hits late',
+        desc: 'Glamorous leather-couch supper club that flips into an intimate DJ dance lounge after 10 PM ($18–$25+ cocktails). Grand Bar & Salon upstairs is an easier walk-in.',
+        door: '⚠️ HARD DOOR LATE: Very selective walk-in door for 3 guys after 11:30 PM (sometimes ask for host/DJ names). Book an earlier Resy table ($35 Fri/Sat Parlor cover) or call (917) 581-3282 ahead.',
+        doorWarn: true,
+        url: 'https://www.clubroomnyc.com/',
+        urlLabel: 'Club Room / Resy'
+      },
+      {
+        id: 'seville',
+        name: 'The Seville',
+        neighborhood: 'NoMad',
+        address: '22 E 29th St, New York, NY 10016',
+        coords: [40.74464, -73.98560],
+        days: ['fri', 'sat'],
+        category: 'lounge',
+        tags: ['lounge', 'hiphop'],
+        friDistance: '~15 min Uber from Kinda Nice (~10 min to hotel)',
+        satDistance: '~10 min cab from Midtown East',
+        hours: 'Fri & Sat · Till 4 AM',
+        crowd: '30s–40s dressed-up crowd',
+        music: 'Live bands early → 90s hip-hop, soul, throwbacks & open-format DJs late',
+        desc: 'Top-rated NYC basement cocktail lounge for dancing in your 30s without a mega-club vibe. Right beneath Hotel Seville.',
+        door: 'Dress sharp and reserve ahead online',
+        url: 'https://www.thesevillenyc.com/',
+        urlLabel: 'Reserve / Site'
+      },
+      {
+        id: 'georgia-room',
+        name: 'Georgia Room (Freehand Hotel)',
+        neighborhood: 'Gramercy / Flatiron',
+        address: '23 Lexington Ave, New York, NY 10010',
+        coords: [40.73976, -73.98431],
+        days: ['fri', 'sat'],
+        category: 'lounge',
+        tags: ['lounge'],
+        friDistance: '~15 min Uber from Kinda Nice',
+        satDistance: '~10 min cab from Midtown East',
+        hours: 'Fri & Sat · 10 PM – 4 AM',
+        crowd: '25–35+ stylish hotel crowd',
+        music: 'Open-format, hip-hop, disco, house (depends on DJ)',
+        desc: 'Glamorous, funky 2nd-floor nightclub/lounge inside the Freehand Hotel—close to our Midtown East base.',
+        door: 'Dressy hotel door—go early, reserve, or get on a list',
+        doorWarn: true
+      },
+      {
+        id: 'pergola',
+        name: 'Pergola',
+        neighborhood: 'NoMad',
+        address: '36 W 28th St, New York, NY 10001',
+        coords: [40.74541, -73.98958],
+        days: ['fri', 'sat'],
+        category: 'lounge',
+        tags: ['lounge'],
+        friDistance: '~15 min Uber from Kinda Nice',
+        satDistance: '~10 min cab from Midtown East',
+        hours: 'Fri & Sat · Late',
+        crowd: '25–40 social lounge crowd',
+        music: 'DJs, open-format & live sax on Saturdays',
+        desc: 'Spacious, dimly lit bi-level restaurant & hookah lounge near The Seville—great for dinner/drinks that build into late-night music.',
+        door: 'Business casual; easy to reserve via OpenTable',
+        url: 'https://www.opentable.com/r/pergola',
+        urlLabel: 'OpenTable'
+      },
+      {
+        id: 'macao',
+        name: 'Macao Trading Company',
+        neighborhood: 'Tribeca',
+        address: '311 Church St, New York, NY 10013',
+        coords: [40.71961, -74.00391],
+        days: ['sat'],
+        category: 'lounge',
+        tags: ['lounge'],
+        satDistance: '~18 min cab from Midtown East',
+        hours: 'Fri & Sat · Late',
+        crowd: '30s+ Tribeca crowd',
+        music: 'Downstairs weekend DJs (open-format / throwbacks)',
+        desc: 'Atmospheric 1930s-Macau-inspired restaurant & cocktail bar where the downstairs lounge flips into a lively late-night dance spot.',
+        door: 'Smart casual; reserve for dinner or head straight to the downstairs bar',
+        url: 'https://www.macaonyc.com/',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'bathtub-gin',
+        name: 'Bathtub Gin',
+        neighborhood: 'Chelsea',
+        address: '132 9th Ave, New York, NY 10011',
+        coords: [40.74356, -74.00314],
+        days: ['sat'],
+        category: 'lounge',
+        tags: ['lounge'],
+        satDistance: '~15 min cab from Midtown East (2 blocks from La Victoria)',
+        hours: 'Thu–Sat · Late',
+        crowd: '30s+ speakeasy crowd',
+        music: 'Weekend DJs (hip-hop, throwbacks, dance hits)',
+        desc: 'Hidden Chelsea speakeasy behind a coffee shop—starts cocktails-first and gets loud with dancing once the DJ ramps up.',
+        door: 'Reserve ahead; great pairing right near La Victoria',
+        url: 'https://www.bathtubginnyc.com/',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'obvio',
+        name: 'Obvio',
+        neighborhood: 'NoMad',
+        address: '3 E 28th St, New York, NY 10016',
+        coords: [40.74461, -73.98653],
+        days: ['sat'],
+        category: 'lounge',
+        tags: ['lounge'],
+        satDistance: '~10 min cab from Midtown East (1 min from The Seville)',
+        hours: 'Thu–Sat · 5 PM – 2 AM',
+        crowd: '30s+ stylish cocktail crowd',
+        music: 'Cocktail lounge early → DJ-driven room late',
+        desc: 'Elevated NoMad cocktail bar that shifts into higher-energy DJ vibes late night—steps from The Seville.',
+        door: 'No cover; reservations strongly recommended Fri/Sat',
+        url: 'https://www.obvionyc.com/',
+        urlLabel: 'Website'
+      },
+      {
+        id: 'lpr',
+        name: 'Matinée Social Club @ Le Poisson Rouge',
+        neighborhood: 'Greenwich Village',
+        address: '158 Bleecker St, New York, NY 10012',
+        coords: [40.72843, -73.99988],
+        days: ['sat'],
+        category: 'warmup',
+        tags: ['warmup', 'hiphop'],
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Sat Dec 5 · 5:00 PM – 10:00 PM',
+        crowd: '30s–40s early-evening dance crowd',
+        eventByDay: { sat: 'Early Party: Matinée Holiday (5 PM – 10 PM)' },
+        music: '80s/90s/2000s pop, hip-hop, R&B, throwbacks',
+        desc: 'Cult-favorite NYC 30s/40s early dance party—fun way to kick off Saturday before heading to a late-night reggaeton spot.',
+        door: 'Ticketed event (21+)',
+        url: 'https://donyc.com/events/2026/12/5',
+        urlLabel: 'Event Listing'
+      },
+      {
+        id: 'joyface',
+        name: 'Joyface',
+        neighborhood: 'East Village (Alphabet City)',
+        address: '104 Avenue C, New York, NY 10009',
+        coords: [40.72392, -73.97879],
+        days: ['sat'],
+        category: 'warmup',
+        tags: ['warmup'],
+        satDistance: '~15 min cab from Midtown East',
+        hours: 'Sat Dec 5 · 5:00 PM – 10:00 PM (Bar open till 3 AM)',
+        crowd: '30s–40s crowd favorite',
+        eventByDay: { sat: 'Early Party: Matinée Disco (5–10 PM · Free Pizza at 8 PM)' },
+        music: '70s disco, funk, Motown, 80s/90s throwbacks',
+        desc: 'Retro 70s living-room bar (waterbed and all) famous for its packed 30s/40s early Saturday dance party with free pizza at 8 PM.',
+        door: 'Ticketed / line builds later on weekends',
+        url: 'https://joyface.nyc/',
+        urlLabel: 'Website'
+      }
+    ];
+
+    const MAPS = {};
+    const ALL_ANNOTATIONS = { fri: {}, sat: {} };
+    const VISIBLE_ANNOTATIONS = { fri: {}, sat: {} };
+    const ANCHOR_ANNOTATIONS = { fri: {}, sat: {} };
+    const ACTIVE_FILTER = { fri: 'all', sat: 'all' };
+    let MAPKIT_READY = false;
+    let ACTIVE_TOKEN = '';
+
+    // Picks state: { fri: Set, sat: Set }
+    const PICKS = { fri: new Set(), sat: new Set() };
+
+    function loadPicks() {
+      const hash = window.location.hash || '';
+      const match = hash.match(/picks=([^&]+)/);
+      if (match) {
+        try {
+          const decoded = decodeURIComponent(match[1]);
+          decoded.split('|').forEach(part => {
+            const [day, ids] = part.split(':');
+            if ((day === 'fri' || day === 'sat') && ids) {
+              ids.split(',').filter(Boolean).forEach(id => PICKS[day].add(id));
+            }
+          });
+          savePicksToStorage();
+          return;
+        } catch (e) {}
+      }
+      try {
+        const saved = JSON.parse(localStorage.getItem('nyc_weekend_picks_v1') || '{}');
+        (saved.fri || []).forEach(id => PICKS.fri.add(id));
+        (saved.sat || []).forEach(id => PICKS.sat.add(id));
+      } catch (e) {}
+    }
+
+    function savePicksToStorage() {
+      try {
+        localStorage.setItem('nyc_weekend_picks_v1', JSON.stringify({
+          fri: [...PICKS.fri],
+          sat: [...PICKS.sat]
+        }));
+      } catch (e) {}
+    }
+
+    function encodePicksHash() {
+      const parts = [];
+      if (PICKS.fri.size) parts.push('fri:' + [...PICKS.fri].join(','));
+      if (PICKS.sat.size) parts.push('sat:' + [...PICKS.sat].join(','));
+      return parts.length ? '#picks=' + encodeURIComponent(parts.join('|')) : '';
+    }
+
+    function gmapsUrl(place) {
+      return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${place.name} ${place.address}`);
+    }
+
+    function appleMapsUrl(place) {
+      return `https://maps.apple.com/?q=${encodeURIComponent(place.name)}&ll=${place.coords[0]},${place.coords[1]}&address=${encodeURIComponent(place.address)}`;
+    }
+
+    function getConfiguredToken() {
+      const param = new URLSearchParams(window.location.search).get('token');
+      if (param && param.trim()) return param.trim();
+      try {
+        const stored = sessionStorage.getItem('nyc_apple_mapkit_token');
+        if (stored && stored.trim()) return stored.trim();
+      } catch (e) {}
+      if (APPLE_MAPKIT_TOKEN && APPLE_MAPKIT_TOKEN !== 'PASTE_YOUR_APPLE_MAPKIT_TOKEN_HERE') {
+        return APPLE_MAPKIT_TOKEN.trim();
+      }
+      return '';
+    }
+
+    function showMapOverlay(day, title, htmlBody, showInput = true) {
+      const el = document.getElementById(`map-${day}`);
+      if (!el) return;
+      el.innerHTML = `
+        <div class="map-overlay-msg">
+          <h4>${title}</h4>
+          <p>${htmlBody}</p>
+          ${showInput ? `
+            <div class="token-test-row">
+              <input class="token-input" id="token-input-${day}" type="text" placeholder="Paste Apple MapKit JS JWT to preview now…" autocomplete="off" />
+              <button class="action-btn primary" type="button" onclick="applyPreviewToken('${day}')">Load Apple Maps</button>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function applyPreviewToken(day) {
+      const inp = document.getElementById(`token-input-${day}`);
+      const val = inp ? inp.value.trim() : '';
+      if (!val) return;
+      try { sessionStorage.setItem('nyc_apple_mapkit_token', val); } catch (e) {}
+      if (MAPKIT_READY) {
+        window.location.reload();
+        return;
+      }
+      ACTIVE_TOKEN = val;
+      bootMapKit(val);
+    }
+
+    const CALLOUT_DELEGATE = {
+      calloutContentForAnnotation(annotation) {
+        const d = annotation.data || {};
+        const wrap = document.createElement('div');
+        wrap.className = 'mk-callout';
+
+        if (d.isAnchor) {
+          const a = d.anchor;
+          wrap.innerHTML = `
+            <div class="mk-callout-sub">${a.neighborhood} · ${a.address}</div>
+            <div>${a.note}</div>
+            <div class="mk-callout-links">
+              <a class="mk-callout-btn" href="${appleMapsUrl(a)}" target="_blank" rel="noopener">Apple Maps ↗</a>
+              <a class="mk-callout-btn" href="${gmapsUrl(a)}" target="_blank" rel="noopener">Google Maps ↗</a>
+            </div>
+          `;
+          return wrap;
+        }
+
+        const v = d.venue;
+        const day = d.day;
+        const recLine = v.recommendedBy
+          ? `<div style="margin-bottom:4px;color:#fcd683;font-weight:600;">★ Recommended by ${v.recommendedBy}</div>`
+          : '';
+        const evLine = v.eventByDay && v.eventByDay[day]
+          ? `<div style="margin-bottom:5px;color:#ff8fb5;font-weight:600;">${v.eventByDay[day]}</div>`
+          : '';
+
+        wrap.innerHTML = `
+          <div class="mk-callout-sub">${v.neighborhood} · ${v.address}</div>
+          ${recLine}
+          ${evLine}
+          <div><strong>Music:</strong> ${v.music}</div>
+          <div style="margin-top:3px;"><strong>Crowd:</strong> ${v.crowd}</div>
+          <div class="mk-callout-links">
+            <button class="mk-callout-btn" type="button" data-view-card="1">View Card</button>
+            <a class="mk-callout-btn" href="${appleMapsUrl(v)}" target="_blank" rel="noopener">Apple Maps ↗</a>
+            <a class="mk-callout-btn" href="${gmapsUrl(v)}" target="_blank" rel="noopener">Google Maps ↗</a>
+          </div>
+        `;
+        const viewBtn = wrap.querySelector('[data-view-card]');
+        if (viewBtn) {
+          viewBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            scrollToCard(day, v.id);
+          });
+        }
+        return wrap;
+      }
+    };
+
+    function createVenueAnnotation(day, v) {
+      const coord = new mapkit.Coordinate(v.coords[0], v.coords[1]);
+      return new mapkit.Annotation(
+        coord,
+        () => {
+          const el = document.createElement('div');
+          el.className = 'pin-dot';
+          el.style.background = COLORS[v.category];
+          return el;
+        },
+        {
+          title: v.name,
+          subtitle: v.neighborhood,
+          anchorOffset: new DOMPoint(0, 0),
+          animates: false,
+          calloutEnabled: true,
+          callout: CALLOUT_DELEGATE,
+          data: { isAnchor: false, day, venue: v }
+        }
+      );
+    }
+
+    function createAnchorAnnotation(a) {
+      const coord = new mapkit.Coordinate(a.coords[0], a.coords[1]);
+      return new mapkit.Annotation(
+        coord,
+        () => {
+          const el = document.createElement('div');
+          el.className = a.type === 'hotel' ? 'pin-hotel' : 'pin-anchor';
+          el.textContent = a.label;
+          return el;
+        },
+        {
+          title: a.name,
+          subtitle: a.neighborhood,
+          anchorOffset: new DOMPoint(0, 0),
+          animates: false,
+          displayPriority: mapkit.Annotation.DisplayPriority.Required,
+          calloutEnabled: true,
+          callout: CALLOUT_DELEGATE,
+          data: { isAnchor: true, anchor: a }
+        }
+      );
+    }
+
+    function initDayMap(day) {
+      const container = document.getElementById(`map-${day}`);
+      if (!container) return;
+      container.innerHTML = '';
+
+      const map = new mapkit.Map(container, {
+        colorScheme: mapkit.Map.ColorSchemes.Dark,
+        mapType: mapkit.Map.MapTypes.MutedStandard,
+        showsCompass: mapkit.FeatureVisibility.Adaptive,
+        showsZoomControl: true,
+        showsMapTypeControl: false,
+        showsScale: mapkit.FeatureVisibility.Hidden,
+        isRotationEnabled: false,
+        padding: new mapkit.Padding(44, 36, 44, 36)
+      });
+
+      MAPS[day] = map;
+      ALL_ANNOTATIONS[day] = {};
+      VISIBLE_ANNOTATIONS[day] = {};
+      ANCHOR_ANNOTATIONS[day] = {};
+
+      const anchorIds = day === 'fri' ? ['hotel', 'the-rat', 'kinda-nice'] : ['hotel'];
+      const anchorList = [];
+      anchorIds.forEach(aid => {
+        const ann = createAnchorAnnotation(ANCHORS[aid]);
+        ANCHOR_ANNOTATIONS[day][aid] = ann;
+        anchorList.push(ann);
+      });
+      map.addAnnotations(anchorList);
+
+      // Dashed route line DUMBO -> Kinda Nice on Friday
+      if (day === 'fri') {
+        const routeStyle = new mapkit.Style({
+          strokeColor: COLORS.anchor,
+          lineWidth: 2.5,
+          strokeOpacity: 0.85,
+          lineDash: [6, 8]
+        });
+        const route = new mapkit.PolylineOverlay(
+          [
+            new mapkit.Coordinate(ANCHORS['the-rat'].coords[0], ANCHORS['the-rat'].coords[1]),
+            new mapkit.Coordinate(ANCHORS['kinda-nice'].coords[0], ANCHORS['kinda-nice'].coords[1])
+          ],
+          { style: routeStyle }
+        );
+        map.addOverlay(route);
+      }
+
+      // Create venue annotations for this day
+      const toAdd = [];
+      VENUES.filter(v => v.days.includes(day)).forEach(v => {
+        const ann = createVenueAnnotation(day, v);
+        ALL_ANNOTATIONS[day][v.id] = ann;
+        if (matchesFilter(v, ACTIVE_FILTER[day])) {
+          VISIBLE_ANNOTATIONS[day][v.id] = ann;
+          toAdd.push(ann);
+        }
+      });
+      map.addAnnotations(toAdd);
+
+      fitDayMap(day, false);
+    }
+
+    function fitDayMap(day, animate = true) {
+      const map = MAPS[day];
+      if (!map || !MAPKIT_READY) return;
+      const items = [
+        ...Object.values(ANCHOR_ANNOTATIONS[day]),
+        ...Object.values(VISIBLE_ANNOTATIONS[day])
+      ];
+      if (items.length) {
+        map.showItems(items, {
+          animate,
+          padding: new mapkit.Padding(48, 42, 48, 42),
+          minimumSpan: new mapkit.CoordinateSpan(0.014, 0.014)
+        });
+      }
+    }
+
+    function syncDayMapFilters(day) {
+      const map = MAPS[day];
+      if (!map || !MAPKIT_READY) return;
+      const filter = ACTIVE_FILTER[day];
+      const toAdd = [];
+      const toRemove = [];
+
+      VENUES.filter(v => v.days.includes(day)).forEach(v => {
+        const ann = ALL_ANNOTATIONS[day][v.id];
+        if (!ann) return;
+        const shouldShow = matchesFilter(v, filter);
+        const isShown = Boolean(VISIBLE_ANNOTATIONS[day][v.id]);
+        if (shouldShow && !isShown) {
+          VISIBLE_ANNOTATIONS[day][v.id] = ann;
+          toAdd.push(ann);
+        } else if (!shouldShow && isShown) {
+          delete VISIBLE_ANNOTATIONS[day][v.id];
+          toRemove.push(ann);
+        }
+      });
+
+      if (toRemove.length) map.removeAnnotations(toRemove);
+      if (toAdd.length) map.addAnnotations(toAdd);
+    }
+
+    function bootMapKit(token) {
+      if (!token) {
+        const msg = 'Paste your Apple MapKit JS JWT into <code>APPLE_MAPKIT_TOKEN</code> in <code>index.html</code> (from Apple Developer → Certificates, Identifiers &amp; Profiles → Maps → Tokens), or paste it below to preview immediately.';
+        showMapOverlay('fri', '🍎 Add Your Apple MapKit JS Token', msg, true);
+        showMapOverlay('sat', '🍎 Add Your Apple MapKit JS Token', msg, true);
+        return;
+      }
+
+      ACTIVE_TOKEN = token;
+
+      const onReady = () => {
+        if (MAPKIT_READY) {
+          initDayMap('fri');
+          initDayMap('sat');
+          return;
+        }
+        mapkit.addEventListener('error', event => {
+          const detail = event && event.status ? ` (status: ${event.status})` : '';
+          const errMsg = `Apple MapKit JS authorization failed${detail}. Check that your JWT isn’t expired and that its Origin matches this URL (e.g. <code>https://&lt;user&gt;.github.io</code> or unrestricted for local testing).`;
+          showMapOverlay('fri', '⚠️ Apple MapKit Token Error', errMsg, true);
+          showMapOverlay('sat', '⚠️ Apple MapKit Token Error', errMsg, true);
+        });
+
+        mapkit.init({
+          authorizationCallback(done) {
+            done(ACTIVE_TOKEN);
+          }
+        });
+        MAPKIT_READY = true;
+        initDayMap('fri');
+        initDayMap('sat');
+      };
+
+      if (window.mapkit && window.mapkit.Map) {
+        onReady();
+        return;
+      }
+
+      window.initMapKit = onReady;
+      if (!document.getElementById('apple-mapkit-script')) {
+        const s = document.createElement('script');
+        s.id = 'apple-mapkit-script';
+        s.src = 'https://cdn.apple-mapkit.com/mk/5.x.x/mapkit.core.js';
+        s.crossOrigin = 'anonymous';
+        s.async = true;
+        s.dataset.callback = 'initMapKit';
+        s.dataset.libraries = 'full-map';
+        s.onerror = () => {
+          const errMsg = 'Could not load <code>cdn.apple-mapkit.com</code>. Check your internet connection and reload.';
+          showMapOverlay('fri', '⚠️ Failed to Load Apple MapKit JS', errMsg, false);
+          showMapOverlay('sat', '⚠️ Failed to Load Apple MapKit JS', errMsg, false);
+        };
+        document.head.appendChild(s);
+      }
+    }
+
+    function matchesFilter(venue, filter) {
+      if (filter === 'all') return true;
+      return venue.tags.includes(filter) || venue.category === filter;
+    }
+
+    function categoryLabel(cat) {
+      if (cat === 'reggaeton') return 'Reggaeton / Dembow';
+      if (cat === 'hiphop') return 'Hip-Hop / Top 40';
+      if (cat === 'lounge') return '30s+ Lounge';
+      if (cat === 'warmup') return 'Early Warm-Up';
+      return cat;
+    }
+
+    function renderDay(day) {
+      const filter = ACTIVE_FILTER[day];
+      const grid = document.getElementById(`grid-${day}`);
+      const countEl = document.getElementById(`count-${day}`);
+      const dayVenues = VENUES.filter(v => v.days.includes(day));
+      const visible = dayVenues.filter(v => matchesFilter(v, filter));
+
+      syncDayMapFilters(day);
+      countEl.textContent = `Showing ${visible.length} of ${dayVenues.length} spots`;
+
+      grid.innerHTML = visible.map(v => {
+        const isPicked = PICKS[day].has(v.id);
+        const eventText = v.eventByDay && v.eventByDay[day];
+        const dist = day === 'fri' ? v.friDistance : v.satDistance;
+        const singleDayBadge = v.days.length === 1
+          ? `<span class="badge special">${day === 'fri' ? 'Friday Only' : 'Saturday Only'}</span>`
+          : '';
+        const recBadge = v.recommendedBy
+          ? `<span class="badge rec">★ ${v.recommendedBy} Rec</span>`
+          : '';
+        const warnBadge = v.doorWarn
+          ? `<span class="badge warn">⚠️ Strict Door</span>`
+          : '';
+
+        return `
+          <article class="venue-card ${isPicked ? 'picked' : ''}" id="card-${day}-${v.id}">
+            <div class="card-top">
+              <div>
+                <h3 class="venue-title">${v.name}</h3>
+                <div class="venue-loc">${v.neighborhood} · ${v.address}</div>
+              </div>
+              <button class="heart-btn ${isPicked ? 'active' : ''}" type="button" onclick="togglePick('${day}','${v.id}')" aria-label="Favorite ${v.name}">
+                ${isPicked ? '❤️ Saved' : '🤍 Pick'}
+              </button>
+            </div>
+
+            <div class="badges">
+              <span class="badge ${v.category}">${categoryLabel(v.category)}</span>
+              ${singleDayBadge}
+              ${recBadge}
+              ${warnBadge}
+            </div>
+
+            ${eventText ? `<div class="event-banner ${v.category}">${eventText}</div>` : ''}
+
+            <p class="card-desc">${v.desc}</p>
+
+            <div class="card-details">
+              <div><strong>Music:</strong> ${v.music}</div>
+              <div><strong>Crowd:</strong> ${v.crowd}</div>
+              <div><strong>Hours:</strong> ${v.hours}</div>
+              ${dist ? `<div><strong>Transit:</strong> ${dist}</div>` : ''}
+              <div><strong>Door / Entry:</strong> ${v.door}</div>
+            </div>
+
+            <div class="card-actions">
+              <button class="action-btn primary" type="button" onclick="focusVenue('${day}','${v.id}')">📍 Locate on Map</button>
+              <a class="action-btn" href="${appleMapsUrl(v)}" target="_blank" rel="noopener">Apple Maps ↗</a>
+              <a class="action-btn" href="${gmapsUrl(v)}" target="_blank" rel="noopener">Google Maps ↗</a>
+              ${v.url ? `<a class="action-btn" href="${v.url}" target="_blank" rel="noopener">${v.urlLabel || 'Site'} ↗</a>` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function focusVenue(day, id) {
+      const mapEl = document.getElementById(`map-${day}`);
+      if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const map = MAPS[day];
+      const ann = ALL_ANNOTATIONS[day] && ALL_ANNOTATIONS[day][id];
+      if (map && ann && MAPKIT_READY) {
+        if (!VISIBLE_ANNOTATIONS[day][id]) {
+          VISIBLE_ANNOTATIONS[day][id] = ann;
+          map.addAnnotation(ann);
+        }
+        map.setRegionAnimated(
+          new mapkit.CoordinateRegion(ann.coordinate, new mapkit.CoordinateSpan(0.011, 0.013)),
+          true
+        );
+        setTimeout(() => { ann.selected = true; }, 350);
+      }
+    }
+
+    function focusAnchor(day, id) {
+      const mapEl = document.getElementById(`map-${day}`);
+      if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const map = MAPS[day];
+      const ann = ANCHOR_ANNOTATIONS[day] && ANCHOR_ANNOTATIONS[day][id];
+      if (map && ann && MAPKIT_READY) {
+        map.setRegionAnimated(
+          new mapkit.CoordinateRegion(ann.coordinate, new mapkit.CoordinateSpan(0.011, 0.013)),
+          true
+        );
+        setTimeout(() => { ann.selected = true; }, 350);
+      }
+    }
+
+    function scrollToCard(day, id) {
+      let card = document.getElementById(`card-${day}-${id}`);
+      if (!card) {
+        ACTIVE_FILTER[day] = 'all';
+        document.querySelectorAll(`.filter-pills[data-day="${day}"] .filter-pill`).forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.filter === 'all');
+        });
+        renderDay(day);
+        card = document.getElementById(`card-${day}-${id}`);
+      }
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('highlighted');
+        setTimeout(() => card.classList.remove('highlighted'), 1800);
+      }
+    }
+
+    function togglePick(day, id) {
+      if (PICKS[day].has(id)) PICKS[day].delete(id);
+      else PICKS[day].add(id);
+      savePicksToStorage();
+      updatePicksUI();
+      renderDay(day);
+    }
+
+    function updatePicksUI() {
+      const total = PICKS.fri.size + PICKS.sat.size;
+      document.getElementById('picksCount').textContent = total;
+
+      ['fri', 'sat'].forEach(day => {
+        const listEl = document.getElementById(day === 'fri' ? 'picksListFri' : 'picksListSat');
+        const ids = [...PICKS[day]];
+        if (!ids.length) {
+          listEl.innerHTML = `<li style="color:var(--muted);">No picks yet—tap 🤍 Pick on any venue card.</li>`;
+        } else {
+          listEl.innerHTML = ids.map(id => {
+            const v = VENUES.find(x => x.id === id);
+            if (!v) return '';
+            return `<li>
+              <span><strong>${v.name}</strong> <span style="color:var(--muted);">(${v.neighborhood})</span></span>
+              <button class="remove-pick" type="button" onclick="togglePick('${day}','${id}')">Remove</button>
+            </li>`;
+          }).join('');
+        }
+      });
+    }
+
+    function formatPicksText() {
+      const lines = ['🗽 My NYC Weekend Picks (Dec 4–5):'];
+      const friNames = [...PICKS.fri].map(id => VENUES.find(v => v.id === id)).filter(Boolean);
+      const satNames = [...PICKS.sat].map(id => VENUES.find(v => v.id === id)).filter(Boolean);
+
+      lines.push('');
+      lines.push('FRIDAY (after The Rat + Kinda Nice):');
+      if (friNames.length) friNames.forEach(v => lines.push(`• ${v.name} (${v.neighborhood})`));
+      else lines.push('• (open to anything!)');
+
+      lines.push('');
+      lines.push('SATURDAY:');
+      if (satNames.length) satNames.forEach(v => lines.push(`• ${v.name} (${v.neighborhood})`));
+      else lines.push('• (open to anything!)');
+
+      return lines.join('\n');
+    }
+
+    async function copyText(text, msg) {
+      const toast = document.getElementById('modalToast');
+      try {
+        await navigator.clipboard.writeText(text);
+        toast.textContent = msg;
+      } catch (e) {
+        prompt('Copy this:', text);
+        toast.textContent = msg;
+      }
+      setTimeout(() => { toast.textContent = ''; }, 3000);
+    }
+
+    // Wire filters
+    document.querySelectorAll('.filter-pills').forEach(group => {
+      const day = group.dataset.day;
+      group.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          ACTIVE_FILTER[day] = btn.dataset.filter;
+          group.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderDay(day);
+          fitDayMap(day);
+        });
+      });
+    });
+
+    // Wire modal
+    const modal = document.getElementById('picksModal');
+    document.getElementById('openPicksBtn').addEventListener('click', () => {
+      updatePicksUI();
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+    });
+    document.getElementById('closePicksBtn').addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    });
+    modal.addEventListener('click', e => {
+      if (e.target === modal) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+    document.getElementById('copyPicksBtn').addEventListener('click', () => {
+      copyText(formatPicksText(), '✓ Copied! Paste straight into your group chat.');
+    });
+    document.getElementById('copyShareUrlBtn').addEventListener('click', () => {
+      const base = window.location.href.split('#')[0];
+      const url = base + encodePicksHash();
+      copyText(url, '✓ Shareable link with your picks copied!');
+    });
+    document.getElementById('clearPicksBtn').addEventListener('click', () => {
+      PICKS.fri.clear();
+      PICKS.sat.clear();
+      savePicksToStorage();
+      updatePicksUI();
+      renderDay('fri');
+      renderDay('sat');
+    });
+
+    // Boot
+    loadPicks();
+    renderDay('fri');
+    renderDay('sat');
+    updatePicksUI();
+    bootMapKit(getConfiguredToken());
+  </script>
+</body>
+</html>
