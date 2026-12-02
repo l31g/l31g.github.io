@@ -426,6 +426,9 @@
     .badge.lounge { background: rgba(245, 185, 66, 0.14); color: #fcd683; border-color: rgba(245, 185, 66, 0.32); }
     .badge.warmup { background: rgba(167, 139, 250, 0.16); color: #d1c1ff; border-color: rgba(167, 139, 250, 0.36); }
     .badge.special { background: rgba(52, 211, 153, 0.14); color: #7ef0c4; border-color: rgba(52, 211, 153, 0.34); }
+    .badge.entry-tix { background: rgba(99, 102, 241, 0.18); color: #c7d2fe; border-color: rgba(129, 140, 248, 0.42); }
+    .badge.entry-walkin { background: rgba(52, 211, 153, 0.14); color: #86efac; border-color: rgba(52, 211, 153, 0.36); }
+    .badge.entry-res { background: rgba(245, 185, 66, 0.14); color: #fde68a; border-color: rgba(245, 185, 66, 0.38); }
     .badge.warn { background: rgba(251, 146, 60, 0.16); color: #fdba74; border-color: rgba(251, 146, 60, 0.4); }
     .badge.rec { background: rgba(255, 255, 255, 0.1); color: #fff; border-color: rgba(255, 255, 255, 0.3); }
 
@@ -836,6 +839,7 @@
           <button class="filter-pill" data-filter="reggaeton" type="button">🔥 Reggaeton / Dembow</button>
           <button class="filter-pill" data-filter="hiphop" type="button">🎧 Hip-Hop / Top 40</button>
           <button class="filter-pill" data-filter="lounge" type="button">🍸 30s+ Lounges</button>
+          <button class="filter-pill" data-filter="walkin" type="button">🚪 Easy Walk-In</button>
           <button class="filter-pill" data-filter="williamsburg" type="button">🌉 Near Kinda Nice</button>
         </div>
         <div class="count-label" id="count-fri"></div>
@@ -873,6 +877,7 @@
           <button class="filter-pill" data-filter="reggaeton" type="button">🔥 Reggaeton / Dembow</button>
           <button class="filter-pill" data-filter="hiphop" type="button">🎧 Hip-Hop / Top 40</button>
           <button class="filter-pill" data-filter="lounge" type="button">🍸 30s+ Lounges</button>
+          <button class="filter-pill" data-filter="walkin" type="button">🚪 Easy Walk-In</button>
           <button class="filter-pill" data-filter="warmup" type="button">🕺 Early Warm-Up (5–10 PM)</button>
         </div>
         <div class="count-label" id="count-sat"></div>
@@ -891,16 +896,16 @@
       </div>
       <div class="logistics-grid">
         <div class="info-box">
-          <h3>🎟️ Advance Tickets &amp; Tables</h3>
-          <p>Buy online tickets/RSVPs ahead for <strong>Félix, Copacabana, Out of Ordinary, San Antonios, NEXO, Harbor, or Loosie’s</strong>—it saves $15–$30/person at the door and avoids all-male entry friction. Reserve ahead on Resy/venue sites for <strong>The Seville, Soho Grand Club Room, Cantina Rooftop, or Obvio</strong>.</p>
+          <h3>🎟️ Buy Tickets Ahead (Saves $$$ &amp; Smooth Entry)</h3>
+          <p><strong>Required / big savings for 3 guys:</strong> <strong>Brooklyn Monarch</strong> ($15–$25 online / Buy-2-Get-1-Free vs. $60 door), <strong>Félix</strong> (~$25–$30 Posh), <strong>La Victoria</strong> (23+ · guest list caps men—buy Posh tix), <strong>Loosie’s</strong> ($32 GA vs. $50 men’s door), <strong>Out of Ordinary</strong> ($10–$20 GA vs. $30–$40 door), <strong>Copacabana</strong> (~$20–$40), <strong>Harbor NYC</strong> (from ~$20), <strong>Mehanata</strong> (~$15), <strong>NEXO</strong>, <strong>Avenida</strong>, <strong>Slate</strong>, <strong>San Antonios</strong> (direct via site—skip resellers), <strong>The DL</strong> (Free RSVP &lt;12 AM or Skip-Line), plus 5–10 PM <strong>LPR</strong> &amp; <strong>Joyface</strong>.</p>
         </div>
         <div class="info-box">
-          <h3>👟 Dress Code &amp; IDs</h3>
-          <p>Stick to clean nightlife attire: dark jeans/trousers, nice shirt or sweater, clean sneakers or boots. <strong>No hoodies, jerseys, sweatpants, athletic wear, or Timberlands</strong> at dress-code spots (Katra requires collared shirts + dark sneakers). Bring <strong>physical IDs/passports</strong>—no phone photos.</p>
+          <h3>📅 Reserve Ahead vs. 🚪 Easy Walk-In</h3>
+          <p><strong>Reserve ahead (hard walk-in late):</strong> <strong>Club Room at Soho Grand</strong> ($35 Parlor Resy or call 917-581-3282), <strong>The Seville</strong>, <strong>Bathtub Gin</strong>, <strong>Georgia Room</strong>. <em>Walk-in bar / reserve tables:</em> <strong>Cantina Rooftop</strong> (free booking), <strong>Obvio</strong>, <strong>Macao</strong>, <strong>Pergola</strong>.<br /><br /><strong>Easy walk-ins:</strong> <strong>Bembe</strong> (~$15 door), <strong>Solas</strong>, <strong>Blind Barber</strong>, <strong>Home Sweet Home</strong>, <strong>El Coco</strong>. <em>⚠️ Watch ratio at <strong>Rumpus Room</strong> (1:1 F:M after midnight).</em></p>
         </div>
         <div class="info-box">
-          <h3>🧥 Coat Check &amp; Winter Rooftops</h3>
-          <p>Budget <strong>$5–$10/coat</strong> (keep a little cash handy) so you’re not stuck holding winter jackets on a packed floor. Both <strong>Cantina Rooftop</strong> and <strong>Harbor NYC</strong> have heated retractable glass roofs for December.</p>
+          <h3>👟 Dress Code, IDs &amp; Coat Check</h3>
+          <p>Clean nightlife attire: dark jeans/trousers, nice shirt/sweater, clean sneakers or boots. <strong>No hoodies, jerseys, sweatpants, athletic wear, or Timberlands</strong> at dress-code spots. Bring <strong>physical IDs/passports</strong> (no phone photos) and budget <strong>$5–$10/coat</strong> for December coat check. Both <strong>Cantina Rooftop</strong> and <strong>Harbor NYC</strong> have heated retractable glass roofs.</p>
         </div>
       </div>
     </section>
@@ -999,7 +1004,9 @@
         crowd: 'Late-20s to 30s+',
         music: 'Reggaeton, dembow, hip-hop, dancehall, Afrobeats + live percussionist',
         desc: 'Packed, sweaty, zero-pretension dancefloor—closest regular NYC match to La Pollera Colora’s pure dancing energy.',
-        door: 'Walk-in friendly · ~$15 cover · gets shoulder-to-shoulder after midnight',
+        entryType: 'walkin',
+        entryBadge: '🚪 Walk-In (~$15)',
+        door: 'Walk-in at the door (~$15 cover); gets shoulder-to-shoulder after midnight—arrive earlier to beat the line',
         url: 'https://bembe.us',
         urlLabel: 'Website'
       },
@@ -1018,30 +1025,78 @@
         eventByDay: { fri: 'Friday-Only: LATIN PARTY | Félix (11 PM – 4 AM)' },
         music: 'Reggaeton, dembow, Latin pop',
         desc: 'French bistro by day that turns into a high-energy Friday-only Latin party. Skip dinner and go straight for the 11 PM party.',
-        door: 'Advance Posh tickets required (~$25–$30; everyone needs a ticket or table)',
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets Required (~$25–$30)',
+        door: 'Everyone needs a ticket or table (no exceptions). Buy ahead on Posh (~$25–$30); door tickets cost more.',
         url: 'https://posh.vip/e/latin-party-2026-12-5-9-0',
         urlLabel: 'Posh Tickets'
       },
       {
-        id: 'katra',
-        name: 'Katra Lounge',
-        neighborhood: 'Bowery / LES',
-        address: '217 Bowery, New York, NY 10002',
-        coords: [40.72170, -73.99314],
+        id: 'the-dl',
+        name: 'The DL',
+        neighborhood: 'Lower East Side',
+        address: '95 Delancey St, New York, NY 10002',
+        coords: [40.71862, -73.98928],
         days: ['fri', 'sat'],
         category: 'reggaeton',
         tags: ['reggaeton', 'hiphop'],
-        friDistance: '~8–10 min Uber across Williamsburg Bridge',
+        friDistance: '~7–10 min Uber across Williamsburg Bridge',
         satDistance: '~15 min cab from Midtown East',
-        hours: 'Fri & Sat · Till 4 AM',
-        crowd: '25–40+ grown & sexy NYC crowd',
-        eventByDay: { fri: 'Remix Fridays (2 Floors)', sat: 'Saturday Night Party (2 Floors)' },
-        music: 'Main floor: hip-hop, Top 40, Latin, house · Downstairs: reggaeton, Caribbean, reggae, soca',
-        desc: 'Iconic two-floor Moroccan-themed Bowery lounge—great bridge between hip-hop/Top 40 upstairs and reggaeton/Caribbean downstairs.',
-        door: 'Strict men’s dress code: collared shirt/button-up + dark sneakers (no hats, hoodies, or baggy wear)',
-        doorWarn: true,
-        url: 'https://mtsproductions.com/katra-lounge/',
-        urlLabel: 'Events & Info'
+        hours: 'Fri & Sat · 10 PM – 4 AM',
+        crowd: 'Mid-20s to early-30s (skews slightly younger than SoHo/Copa)',
+        eventByDay: {
+          fri: 'Reggaeton Fridays (2nd-Floor Lounge · DJ Maniatiko)',
+          sat: 'Reggaeton Saturday (2nd-Floor Lounge · DJ Aldez)'
+        },
+        music: '2nd floor: nonstop reggaeton & Latin Top 40 (Bad Bunny, Karol G, Rauw, Feid, Daddy Yankee) · Heated glass rooftop: Top 40 & hip-hop',
+        desc: 'Three-level LES staple where one entry covers every floor—moody dedicated reggaeton lounge underneath a heated glass rooftop.',
+        entryType: 'tix',
+        entryBadge: '🎟️ Free RSVP <12 AM / Skip-Line Tix',
+        door: 'Free RSVP before midnight on Posh/site, or buy Skip-the-Line tickets for express anytime entry (covers all 3 floors).',
+        url: 'https://posh.vip/e/reggaeton-saturday-68',
+        urlLabel: 'Posh RSVP / Tix'
+      },
+      {
+        id: 'mehanata',
+        name: 'Mehanata Bulgarian Bar',
+        neighborhood: 'Lower East Side',
+        address: '113 Ludlow St, New York, NY 10002',
+        coords: [40.71949, -73.98889],
+        days: ['sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        satDistance: '~15 min cab from Midtown East (1 block from The DL)',
+        hours: 'Sat Dec 5 · 10 PM – 4 AM',
+        crowd: '25–35+ quirky, unpretentious LES crowd (21+)',
+        eventByDay: { sat: 'Saturday: Reggaeton Garden / Reggaeton on Ludlow (Perreo Parrty)' },
+        music: 'Reggaeton, perreo, Latin Top 40 hits & throwbacks',
+        desc: 'Wild, dark underground LES dive-club (famous for its sub-zero vodka ice cage + packed basement dancefloor) hosting Perreo Parrty nights—closest LES spirit to Home Sweet Home/Happy Ending with reggaeton.',
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets ~$15 / Walk-In',
+        door: 'Advance tickets ~$15 (recommended to guarantee entry & skip higher door cover); casual-smart dress.',
+        url: 'https://www.planomato.com/en/new-york-city/p/reggaeton-garden-latin-dance-party-new-york',
+        urlLabel: 'Event Info'
+      },
+      {
+        id: 'brooklyn-monarch',
+        name: 'The Brooklyn Monarch (Reggaeton Rave)',
+        neighborhood: 'East Williamsburg, BK',
+        address: '23 Meadow St, Brooklyn, NY 11206',
+        coords: [40.71094, -73.93625],
+        days: ['sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        satDistance: '~25 min Uber from Midtown East (~10 min east of Kinda Nice)',
+        hours: 'Sat Dec 5 · 11 PM – 4 AM',
+        crowd: 'Mid-20s to early-30s rave/dance crowd (21+)',
+        eventByDay: { sat: 'Saturday-Only: Reggaeton Rave (21+ · reggaetonLABS)' },
+        music: 'Reggaeton, perreo, dembow fused with electronic & Latin house drops',
+        desc: 'Big open-floor Brooklyn party with zero bottle-service pretension—higher-energy rave/festival twist on reggaeton.',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy Ahead ($15–$25 vs $60 Door)',
+        door: 'HUGE savings buying online: Early Bird $15 / GA Anytime $25 / Buy-2-Get-1-Free (~$15 ea for 3 guys) vs $60 at the door.',
+        url: 'https://ra.co/events/2546660',
+        urlLabel: 'RA Tickets'
       },
       {
         id: 'san-antonios',
@@ -1062,7 +1117,9 @@
         },
         music: 'Reggaeton, perreo, Colombian & Y2K Latin hits',
         desc: 'Cozy, high-energy neighborhood Latin/reggaeton bar with free hot dogs all night—literally next door to Rumpus Room.',
-        door: 'Grab RSVPs/tickets directly via sanantoniosnyc.com (no Timberlands, sweatpants, or jerseys)',
+        entryType: 'tix',
+        entryBadge: '🎟️ RSVP / Tix Direct (No Resellers)',
+        door: 'Grab RSVPs/tickets directly via sanantoniosnyc.com (avoid $69 reseller sites). No Timberlands, sweatpants, or jerseys.',
         url: 'https://www.sanantoniosnyc.com/',
         urlLabel: 'Official Site'
       },
@@ -1081,7 +1138,9 @@
         eventByDay: { fri: 'Friday-Only: NUEVAYOL Fridays / Reggaetón Clásico' },
         music: 'Mixed Latin: reggaetón clásico & dembow blended with salsa, bachata, and merengue',
         desc: 'Took over the classic Taj Lounge space—great adult crowd, literally next door to Slate NY. Note that the music is mixed across reggaeton/dembow and traditional Latin.',
-        door: 'Buy online GA ($10–$20) to skip the $30–$40 men’s cover at the door',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy GA ($10–$20 vs $30–$40 Door)',
+        door: 'Buy online GA ($10–$20) to skip the $30–$40 men’s cover at the door.',
         url: 'https://www.eventbrite.com/e/nuevayol-fridays-the-latin-sound-of-nyc-out-of-ordinary-tickets-2003046312441',
         urlLabel: 'Eventbrite'
       },
@@ -1100,7 +1159,9 @@
         eventByDay: { fri: 'Friday-Only: AVENIDA DE PERREO (Latin Rooftop Party)' },
         music: 'Reggaeton, perreo, dembow (with some bachata/merengue mixed in)',
         desc: 'Mexican cantina & rooftop venue right by Penn Station that flips into a weekly Friday reggaeton party.',
-        door: 'Tickets / tables via Iclubnyc; physical 21+ ID required',
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets / RSVP Ahead',
+        door: 'Grab advance tickets/tables via Iclubnyc; physical 21+ ID required.',
         url: 'https://events.extrachill.com/events/avenida-de-perreo-latin-reggaeton-rooftop-party-at-avenida-nyc',
         urlLabel: 'Event Details'
       },
@@ -1114,15 +1175,38 @@
         category: 'reggaeton',
         tags: ['reggaeton'],
         friDistance: '~15–18 min Uber from Kinda Nice',
-        satDistance: '~15 min cab from Midtown East',
+        satDistance: '~15 min cab from Midtown East (5-min walk from El Coco)',
         hours: 'Fri & Sat · 11 PM – 4 AM',
-        crowd: '25–40 upscale Latino club crowd',
+        crowd: '23+ / 25–40 upscale Latino club crowd',
         music: 'Reggaeton, dembow, Latin hits, hip-hop',
         desc: 'Two-floor tropical-themed Miami-import Latino nightclub in Chelsea/Meatpacking with serious sound and strong bottle/dance energy.',
-        door: 'Selective Chelsea door—dress sharp and get guestlist/tickets or arrive before 11:30 PM',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy Posh Tix (23+ · Strict Door)',
+        door: 'Guest list caps men (first 30 guys before 12:30 AM at doorman’s discretion). For 3 guys, buy advance Posh tickets for guaranteed entry & dress sharp.',
         doorWarn: true,
         url: 'https://lavictorianyc.com',
         urlLabel: 'Website'
+      },
+      {
+        id: 'el-coco',
+        name: 'El Coco (Chelsea)',
+        neighborhood: 'Chelsea',
+        address: '202 8th Ave, New York, NY 10011',
+        coords: [40.74351, -73.99943],
+        days: ['fri', 'sat'],
+        category: 'reggaeton',
+        tags: ['reggaeton'],
+        friDistance: '~15 min Uber from Kinda Nice (5-min walk to La Victoria)',
+        satDistance: '~15 min cab from Midtown East (5-min walk to La Victoria & Bathtub Gin)',
+        hours: 'Fri & Sat · Dinner / Late-Night DJ Warm-Up',
+        crowd: '25–35+ lively neighborhood crowd',
+        music: 'Live DJ blasting reggaeton & Latin Top 40 bangers',
+        desc: 'Affordable Chelsea taqueria & margarita bar with a live DJ on Fri/Sat—sit-down/sing-along pre-game rather than a full dancefloor, 5 min on foot from La Victoria & Bathtub Gin.',
+        entryType: 'walkin',
+        entryBadge: '🚪 Walk-In / Easy Table',
+        door: 'No cover; casual walk-in or quick OpenTable reservation.',
+        url: 'https://www.opentable.com/r/el-coco-new-york',
+        urlLabel: 'OpenTable'
       },
       {
         id: 'copacabana',
@@ -1139,7 +1223,9 @@
         eventByDay: { sat: 'Saturday-Only: #1 REGGAETON SPACE @ Copa' },
         music: 'Reggaeton-focused with dembow and some salsa/bachata/merengue mixed in',
         desc: 'Historic NYC Latin nightclub with a real dancefloor, empanadas at the bar, and an adult crowd where 35 fits right in.',
-        door: 'Advance tickets ~$20–$40; easy pair with Cantina Rooftop 5 min away',
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets ~$20–$40 (or Door)',
+        door: 'Buy advance tickets on Eventbrite (~$20–$40) for smooth entry; door cover is higher. Easy pair with Cantina Rooftop 5 min away.',
         url: 'https://www.eventbrite.com/e/1-reggaeton-space-latin-reggaeton-party-copa-tickets-2005346221531',
         urlLabel: 'Eventbrite'
       },
@@ -1158,7 +1244,9 @@
         eventByDay: { sat: 'Heated Glass Rooftop · Dinner, Margaritas & Live DJ' },
         music: 'Reggaeton, Latin hits, hip-hop, Top 40',
         desc: 'All-weather heated retractable glass Mexican rooftop. More table-driven party than open dancefloor—ideal 8:30–11 PM kickoff before Copacabana or Harbor NYC.',
-        door: 'Free online table reservations (no deposit); walk-ins welcome',
+        entryType: 'res',
+        entryBadge: '📅 Free Table Booking / Walk-In',
+        door: 'Free online table reservations (no deposit, 90-min tables); walk-ins also welcome at the bar.',
         url: 'https://cantinarooftop.com/',
         urlLabel: 'Reserve / Menu'
       },
@@ -1174,12 +1262,14 @@
         satDistance: '~10 min cab from Midtown East',
         hours: 'Sat Dec 5 · 11 PM – 4 AM',
         crowd: '25–35+ Midtown Latin crowd',
-        eventByDay: { sat: 'Saturday-Only: DISTRICT PERREO (Latin & Reggaeton Party)' },
+        eventByDay: { sat: 'Saturday-Only: DISTRICT PERREO / Pure Perreo' },
         music: 'Reggaeton, perreo, dembow, Latin pop (plus salsa/merengue/rock en español)',
         desc: 'Multi-level Midtown club (Main Floor, Top Lounge, Speakeasy Bottom Lounge) hosting a dedicated Saturday perreo dance night.',
-        door: 'Advance tickets recommended; smart nightlife attire',
-        url: 'https://nexonewyork.com/',
-        urlLabel: 'Official Site'
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets Ahead Recommended',
+        door: 'Buy Eventbrite GA tickets ahead for smooth entry; smart nightlife attire (no jerseys).',
+        url: 'https://www.eventbrite.com/e/latin-reggaeton-dance-party-saturday-nexo-nyc-tickets-2005494047683',
+        urlLabel: 'Eventbrite'
       },
       {
         id: 'harbor',
@@ -1196,7 +1286,9 @@
         eventByDay: { sat: 'Saturday-Only: Good Life Saturdays (Hip-Hop & R&B)' },
         music: 'Hip-hop & R&B',
         desc: 'Heated retractable glass rooftop club overlooking the Hudson River—great hip-hop/R&B option right next to Cantina Rooftop and Copacabana.',
-        door: 'Upscale dress code; grab advance tickets/guestlist to avoid door friction',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy GA Ahead (from ~$20)',
+        door: 'Buy advance GA tickets online (from ~$20) rather than walking up cold as 3 guys; upscale dress code.',
         url: 'https://mtsproductions.com/event/good-life-saturdays-harbor-nyc-saturday-december-5th/',
         urlLabel: 'Tickets & Info'
       },
@@ -1216,7 +1308,9 @@
         eventByDay: { fri: 'Slate Fridays (Hip-Hop, Top 40 & Party Hits)' },
         music: 'Hip-hop, Top 40, party hits',
         desc: 'Massive multi-level Flatiron venue (giant indoor slide & games upstairs, full club floor downstairs). Literally next door to Out of Ordinary.',
-        door: 'Tickets via Posh / door; 21+ with physical ID',
+        entryType: 'tix',
+        entryBadge: '🎟️ Posh Tickets / Door Cover',
+        door: 'Grab Posh tickets ahead to skip higher door cover; 21+ physical ID required.',
         url: 'https://posh.vip/e/slate-fridays-124',
         urlLabel: 'Posh Tickets'
       },
@@ -1235,7 +1329,10 @@
         eventByDay: { sat: 'Saturday-Only Underground Hip-Hop & R&B Club' },
         music: 'Hip-hop, R&B, open format',
         desc: 'Raw-concrete subterranean club underneath the Moxy Bowery with an exploded disco ball and one of the best sound systems downtown.',
-        door: 'Upscale nightlife attire; GA tickets or tables via Dream Hospitality',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy GA ($32 vs $50 Men’s Door)',
+        door: 'Buy GA online ($32 all-in) or grab early Free RSVP—walk-in men report $50 covers or steep table quotes. Upscale nightlife dress.',
+        doorWarn: true,
         url: 'https://www.dreamhospitalitygroup.com/loosies',
         urlLabel: 'Tickets & Info'
       },
@@ -1254,7 +1351,10 @@
         crowd: 'Late-20s to 30s',
         music: 'Hip-hop, throwbacks, disco/boogie, current hits',
         desc: 'Small, dark, vintage-styled LES dance club right next door to San Antonios—very close to old-school Happy Ending’s intimate lounge-club feel.',
-        door: 'Casual chic; easier than hotel clubs, arrive before peak rush if walking in'
+        entryType: 'warn',
+        entryBadge: '⚠️ Watch Ratio After Midnight',
+        door: 'Reservation rules specify a 1:1 female-to-male ratio—walk-in works best early (10–11 PM), otherwise 3 guys may get ratio pushback at peak.',
+        doorWarn: true
       },
       {
         id: 'solas',
@@ -1271,7 +1371,9 @@
         crowd: 'Late-20s to late-30s',
         music: 'Hip-hop, Top 40, Latin mix (upstairs DJ)',
         desc: 'Unpretentious two-level East Village staple with a dance lounge upstairs—zero velvet-rope drama and super comfortable for mid-30s.',
-        door: 'Easy walk-in door, low/no pretension',
+        entryType: 'walkin',
+        entryBadge: '🚪 Easy Walk-In',
+        door: 'Easy walk-in door, zero velvet-rope attitude.',
         url: 'https://solasbar.com',
         urlLabel: 'Website'
       },
@@ -1286,11 +1388,13 @@
         tags: ['hiphop'],
         friDistance: '~10–12 min Uber from Kinda Nice',
         satDistance: '~12 min cab from Midtown East',
-        hours: 'Fri & Sat · Late',
+        hours: 'Thu–Sat · Backroom opens 7 PM – Late',
         crowd: 'Mid-20s to mid-30s young professionals',
         music: 'Old-school hip-hop, 2000s throwbacks, current hits',
         desc: 'Real working barbershop hiding a packed backroom speakeasy dance bar with great cocktails and throwback hip-hop DJs.',
-        door: 'Walk-in; lines build after 11:30 PM on weekends'
+        entryType: 'walkin',
+        entryBadge: '🚪 Walk-In (Line After 11:30)',
+        door: 'Walk-in, no tickets needed; weekend line builds after 11:30 PM.'
       },
       {
         id: 'home-sweet-home',
@@ -1306,7 +1410,9 @@
         crowd: 'Mixed 25–35+ downtown crowd',
         music: 'Rotating nightly DJs (throwbacks, disco, hip-hop, indie/punk)',
         desc: 'The classic dark, sweaty Chrystie St basement dive-dance bar with taxidermy and zero attitude. Check their IG/door that night for the DJ genre.',
-        door: 'Small cover at the door; zero dress-code stress',
+        entryType: 'walkin',
+        entryBadge: '🚪 Walk-In (Small Cover)',
+        door: 'Walk-in with small door cover (keep some cash just in case); zero dress-code stress.',
         url: 'https://homesweethomethebar.com/',
         urlLabel: 'Website'
       },
@@ -1326,6 +1432,8 @@
         crowd: '30s–40s+ polished SoHo crowd',
         music: 'Live jazz early → classic hip-hop (Biggie/90s), rock/funk/disco throwbacks & dance hits late',
         desc: 'Glamorous leather-couch supper club that flips into an intimate DJ dance lounge after 10 PM ($18–$25+ cocktails). Grand Bar & Salon upstairs is an easier walk-in.',
+        entryType: 'res',
+        entryBadge: '📅 Reserve (Hard Walk-In Late)',
         door: '⚠️ HARD DOOR LATE: Very selective walk-in door for 3 guys after 11:30 PM (sometimes ask for host/DJ names). Book an earlier Resy table ($35 Fri/Sat Parlor cover) or call (917) 581-3282 ahead.',
         doorWarn: true,
         url: 'https://www.clubroomnyc.com/',
@@ -1342,11 +1450,14 @@
         tags: ['lounge', 'hiphop'],
         friDistance: '~15 min Uber from Kinda Nice (~10 min to hotel)',
         satDistance: '~10 min cab from Midtown East',
-        hours: 'Fri & Sat · Till 4 AM',
+        hours: 'Tue–Sat · 6 PM – 2 AM+',
         crowd: '30s–40s dressed-up crowd',
         music: 'Live bands early → 90s hip-hop, soul, throwbacks & open-format DJs late',
         desc: 'Top-rated NYC basement cocktail lounge for dancing in your 30s without a mega-club vibe. Right beneath Hotel Seville.',
-        door: 'Dress sharp and reserve ahead online',
+        entryType: 'res',
+        entryBadge: '📅 Reservation Required',
+        door: 'Dress sharp and reserve ahead online—hostess regularly turns away walk-ins without reservations.',
+        doorWarn: true,
         url: 'https://www.thesevillenyc.com/',
         urlLabel: 'Reserve / Site'
       },
@@ -1365,7 +1476,9 @@
         crowd: '25–35+ stylish hotel crowd',
         music: 'Open-format, hip-hop, disco, house (depends on DJ)',
         desc: 'Glamorous, funky 2nd-floor nightclub/lounge inside the Freehand Hotel—close to our Midtown East base.',
-        door: 'Dressy hotel door—go early, reserve, or get on a list',
+        entryType: 'res',
+        entryBadge: '📅 List / Early Arrival',
+        door: 'Selective hotel door for 3 guys late—dress sharp, arrive near 10–11 PM, or get on a list/table.',
         doorWarn: true
       },
       {
@@ -1379,13 +1492,15 @@
         tags: ['lounge'],
         friDistance: '~15 min Uber from Kinda Nice',
         satDistance: '~10 min cab from Midtown East',
-        hours: 'Fri & Sat · Late',
+        hours: 'Daily · 4 PM – 2 AM',
         crowd: '25–40 social lounge crowd',
         music: 'DJs, open-format & live sax on Saturdays',
         desc: 'Spacious, dimly lit bi-level restaurant & hookah lounge near The Seville—great for dinner/drinks that build into late-night music.',
-        door: 'Business casual; easy to reserve via OpenTable',
-        url: 'https://www.opentable.com/r/pergola',
-        urlLabel: 'OpenTable'
+        entryType: 'res',
+        entryBadge: '📅 Reserve / Walk-In Bar',
+        door: 'Business casual; reserve tables directly on their site (walk-ins at bar as space allows).',
+        url: 'https://pergolanewyork.com',
+        urlLabel: 'Website'
       },
       {
         id: 'macao',
@@ -1397,11 +1512,13 @@
         category: 'lounge',
         tags: ['lounge'],
         satDistance: '~18 min cab from Midtown East',
-        hours: 'Fri & Sat · Late',
+        hours: 'Fri & Sat · 5 PM – 4 AM',
         crowd: '30s+ Tribeca crowd',
         music: 'Downstairs weekend DJs (open-format / throwbacks)',
         desc: 'Atmospheric 1930s-Macau-inspired restaurant & cocktail bar where the downstairs lounge flips into a lively late-night dance spot.',
-        door: 'Smart casual; reserve for dinner or head straight to the downstairs bar',
+        entryType: 'res',
+        entryBadge: '📅 Reserve Dinner / Walk-In Bar',
+        door: 'Smart casual; reserve for dinner/tables or walk in to the downstairs bar.',
         url: 'https://www.macaonyc.com/',
         urlLabel: 'Website'
       },
@@ -1414,12 +1531,14 @@
         days: ['sat'],
         category: 'lounge',
         tags: ['lounge'],
-        satDistance: '~15 min cab from Midtown East (2 blocks from La Victoria)',
-        hours: 'Thu–Sat · Late',
+        satDistance: '~15 min cab from Midtown East (2 blocks from La Victoria & El Coco)',
+        hours: 'Fri & Sat · 5 PM – 3 AM',
         crowd: '30s+ speakeasy crowd',
         music: 'Weekend DJs (hip-hop, throwbacks, dance hits)',
         desc: 'Hidden Chelsea speakeasy behind a coffee shop—starts cocktails-first and gets loud with dancing once the DJ ramps up.',
-        door: 'Reserve ahead; great pairing right near La Victoria',
+        entryType: 'res',
+        entryBadge: '📅 Reserve Strongly Recommended',
+        door: 'Books out on weekends—walk-ins are capacity-only behind a bouncer. Reserve online ahead.',
         url: 'https://www.bathtubginnyc.com/',
         urlLabel: 'Website'
       },
@@ -1437,7 +1556,9 @@
         crowd: '30s+ stylish cocktail crowd',
         music: 'Cocktail lounge early → DJ-driven room late',
         desc: 'Elevated NoMad cocktail bar that shifts into higher-energy DJ vibes late night—steps from The Seville.',
-        door: 'No cover; reservations strongly recommended Fri/Sat',
+        entryType: 'res',
+        entryBadge: '📅 Reserve Lounge / Walk-In Bar',
+        door: 'No cover; bar seats are first-come walk-in, downstairs lounge tables require reservations.',
         url: 'https://www.obvionyc.com/',
         urlLabel: 'Website'
       },
@@ -1451,12 +1572,14 @@
         category: 'warmup',
         tags: ['warmup', 'hiphop'],
         satDistance: '~15 min cab from Midtown East',
-        hours: 'Sat Dec 5 · 5:00 PM – 10:00 PM',
+        hours: 'Sat Dec 5 · 5:00 PM – 10:00 PM (Pizza ~7:30 PM)',
         crowd: '30s–40s early-evening dance crowd',
         eventByDay: { sat: 'Early Party: Matinée Holiday (5 PM – 10 PM)' },
         music: '80s/90s/2000s pop, hip-hop, R&B, throwbacks',
         desc: 'Cult-favorite NYC 30s/40s early dance party—fun way to kick off Saturday before heading to a late-night reggaeton spot.',
-        door: 'Ticketed event (21+)',
+        entryType: 'tix',
+        entryBadge: '🎟️ Buy Tickets Ahead',
+        door: 'Ticketed event (21+); Matinée Social Club regularly sells out ahead.',
         url: 'https://donyc.com/events/2026/12/5',
         urlLabel: 'Event Listing'
       },
@@ -1475,7 +1598,9 @@
         eventByDay: { sat: 'Early Party: Matinée Disco (5–10 PM · Free Pizza at 8 PM)' },
         music: '70s disco, funk, Motown, 80s/90s throwbacks',
         desc: 'Retro 70s living-room bar (waterbed and all) famous for its packed 30s/40s early Saturday dance party with free pizza at 8 PM.',
-        door: 'Ticketed / line builds later on weekends',
+        entryType: 'tix',
+        entryBadge: '🎟️ Tickets 5–10 PM / Walk-In Late',
+        door: 'Buy tickets ahead for the 5–10 PM Matinée Disco (often sells out); later night is walk-in with a line.',
         url: 'https://joyface.nyc/',
         urlLabel: 'Website'
       }
@@ -1654,6 +1779,10 @@
       hotel: 'Courtyard by Marriott New York Manhattan/Midtown East',
       'the-rat': 'The Rat NYC',
       'kinda-nice': 'Kinda Nice',
+      'the-dl': 'The DL',
+      mehanata: 'Mehanata Bulgarian Bar',
+      'brooklyn-monarch': 'The Brooklyn Monarch',
+      'el-coco': 'El Coco',
       'out-of-ordinary': 'Out of Ordinary',
       loosies: "Loosie's",
       'georgia-room': 'Georgia Room',
@@ -2001,6 +2130,7 @@
 
     function matchesFilter(venue, filter) {
       if (filter === 'all') return true;
+      if (filter === 'walkin') return venue.entryType === 'walkin';
       return venue.tags.includes(filter) || venue.category === filter;
     }
 
@@ -2035,6 +2165,16 @@
         const warnBadge = v.doorWarn
           ? `<span class="badge warn">⚠️ Strict Door</span>`
           : '';
+        const entryCls = v.entryType === 'walkin'
+          ? 'entry-walkin'
+          : v.entryType === 'res'
+            ? 'entry-res'
+            : v.entryType === 'warn'
+              ? 'warn'
+              : 'entry-tix';
+        const entryBadge = v.entryBadge
+          ? `<span class="badge ${entryCls}">${v.entryBadge}</span>`
+          : '';
 
         return `
           <article class="venue-card ${isPicked ? 'picked' : ''}" id="card-${day}-${v.id}">
@@ -2050,6 +2190,7 @@
 
             <div class="badges">
               <span class="badge ${v.category}">${categoryLabel(v.category)}</span>
+              ${entryBadge}
               ${singleDayBadge}
               ${recBadge}
               ${warnBadge}
