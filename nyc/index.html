@@ -724,14 +724,6 @@
     }
     .mk-callout-btn:hover { background: rgba(255, 255, 255, 0.2); }
 
-    /* Custom Place Detail Modal */
-    .place-detail-host {
-      min-height: 220px;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #0d101b;
-    }
-
     /* Map legend pin swatch */
     .pin-swatch {
       width: 12px;
@@ -935,17 +927,6 @@
         <button class="btn-secondary" id="clearPicksBtn" type="button">Clear</button>
       </div>
       <div class="toast" id="modalToast"></div>
-    </div>
-  </div>
-
-  <!-- Apple Maps Place Detail Modal -->
-  <div class="modal-backdrop" id="placeModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="placeModalTitle">
-      <div class="modal-head">
-        <h3 id="placeModalTitle">Apple Maps Place Card</h3>
-        <button class="close-btn" id="closePlaceBtn" type="button" aria-label="Close">×</button>
-      </div>
-      <div class="place-detail-host" id="placeDetailHost"></div>
     </div>
   </div>
 
@@ -1508,7 +1489,6 @@
     const ACTIVE_FILTER = { fri: 'all', sat: 'all' };
     let MAPKIT_READY = false;
     let ACTIVE_TOKEN = '';
-    let ACTIVE_PLACE_DETAIL = null;
 
     // Picks state: { fri: Set, sat: Set }
     const PICKS = { fri: new Set(), sat: new Set() };
@@ -1574,25 +1554,6 @@
       return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     }
 
-    function openApplePlaceDetail(placeObj, fallbackTitle) {
-      if (!placeObj || typeof mapkit.PlaceDetail !== 'function') return;
-      const modalEl = document.getElementById('placeModal');
-      const host = document.getElementById('placeDetailHost');
-      const titleEl = document.getElementById('placeModalTitle');
-      if (ACTIVE_PLACE_DETAIL) {
-        try { ACTIVE_PLACE_DETAIL.destroy(); } catch (e) {}
-        ACTIVE_PLACE_DETAIL = null;
-      }
-      host.innerHTML = '';
-      titleEl.textContent = placeObj.name || fallbackTitle || 'Apple Maps Place Card';
-      ACTIVE_PLACE_DETAIL = new mapkit.PlaceDetail(host, placeObj, {
-        colorScheme: mapkit.PlaceDetail.ColorSchemes.Dark,
-        displaysMap: false
-      });
-      modalEl.classList.add('open');
-      modalEl.setAttribute('aria-hidden', 'false');
-    }
-
     function getConfiguredToken() {
       const param = new URLSearchParams(window.location.search).get('token');
       if (param && param.trim()) return param.trim();
@@ -1644,41 +1605,25 @@
 
         if (d.isAnchor) {
           const a = d.anchor;
-          const resolved = RESOLVED_PLACES[a.id];
-          const placeBtn = resolved && typeof mapkit.PlaceDetail === 'function'
-            ? `<button class="mk-callout-btn" type="button" data-apple-detail="1">🍎 Apple Place Card</button>`
-            : '';
           wrap.innerHTML = `
             <div class="mk-callout-title">${a.name}</div>
             <div class="mk-callout-sub">${a.neighborhood} · ${a.address}</div>
             <div>${a.note}</div>
             <div class="mk-callout-links">
-              ${placeBtn}
               <a class="mk-callout-btn" href="${appleMapsUrl(a)}" target="_blank" rel="noopener">Apple Maps ↗</a>
               <a class="mk-callout-btn" href="${gmapsUrl(a)}" target="_blank" rel="noopener">Google Maps ↗</a>
             </div>
           `;
-          const detailBtn = wrap.querySelector('[data-apple-detail]');
-          if (detailBtn) {
-            detailBtn.addEventListener('click', e => {
-              e.stopPropagation();
-              openApplePlaceDetail(resolved, a.name);
-            });
-          }
           return wrap;
         }
 
         const v = d.venue;
         const day = d.day;
-        const resolved = RESOLVED_PLACES[v.id];
         const recLine = v.recommendedBy
           ? `<div style="margin-bottom:4px;color:#fcd683;font-weight:600;">★ Recommended by ${v.recommendedBy}</div>`
           : '';
         const evLine = v.eventByDay && v.eventByDay[day]
           ? `<div style="margin-bottom:5px;color:#ff8fb5;font-weight:600;">${v.eventByDay[day]}</div>`
-          : '';
-        const placeBtn = resolved && typeof mapkit.PlaceDetail === 'function'
-          ? `<button class="mk-callout-btn" type="button" data-apple-detail="1">🍎 Apple Place Card</button>`
           : '';
 
         wrap.innerHTML = `
@@ -1690,7 +1635,6 @@
           <div style="margin-top:3px;"><strong>Crowd:</strong> ${v.crowd}</div>
           <div class="mk-callout-links">
             <button class="mk-callout-btn" type="button" data-view-card="1">View Card</button>
-            ${placeBtn}
             <a class="mk-callout-btn" href="${appleMapsUrl(v)}" target="_blank" rel="noopener">Apple Maps ↗</a>
             <a class="mk-callout-btn" href="${gmapsUrl(v)}" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
@@ -1700,13 +1644,6 @@
           viewBtn.addEventListener('click', e => {
             e.stopPropagation();
             scrollToCard(day, v.id);
-          });
-        }
-        const detailBtn = wrap.querySelector('[data-apple-detail]');
-        if (detailBtn) {
-          detailBtn.addEventListener('click', e => {
-            e.stopPropagation();
-            openApplePlaceDetail(resolved, v.name);
           });
         }
         return wrap;
@@ -2296,21 +2233,6 @@
       updatePicksUI();
       renderDay('fri');
       renderDay('sat');
-    });
-
-    // Wire Apple Place Detail modal
-    const placeModal = document.getElementById('placeModal');
-    function closePlaceModal() {
-      placeModal.classList.remove('open');
-      placeModal.setAttribute('aria-hidden', 'true');
-      if (ACTIVE_PLACE_DETAIL) {
-        try { ACTIVE_PLACE_DETAIL.destroy(); } catch (e) {}
-        ACTIVE_PLACE_DETAIL = null;
-      }
-    }
-    document.getElementById('closePlaceBtn').addEventListener('click', closePlaceModal);
-    placeModal.addEventListener('click', e => {
-      if (e.target === placeModal) closePlaceModal();
     });
 
     // Boot
