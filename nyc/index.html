@@ -149,6 +149,42 @@
       gap: 10px;
       flex-wrap: wrap;
     }
+    .live-banner {
+      margin-top: 18px;
+      background: linear-gradient(135deg, rgba(255, 62, 127, 0.2), rgba(52, 211, 153, 0.12));
+      border: 1px solid rgba(255, 62, 127, 0.48);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .live-banner-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ff9bbd;
+    }
+    .live-banner strong {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.02rem;
+      color: #fff;
+    }
+    .live-banner-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
     .meta-pill {
       font-size: 0.82rem;
       color: var(--text);
@@ -777,6 +813,18 @@
         <span class="meta-pill">🚕 Cab/Uber Friendly Late Night</span>
         <span class="meta-pill">❤️ Tap Hearts to Vote &amp; Share</span>
       </div>
+      <div class="live-banner">
+        <div class="live-banner-text">
+          <span class="live-pill">🔴 Live Update · Friday Late Night</span>
+          <strong>Currently at The DL — 95 Delancey St (LES)</strong>
+          <span class="live-banner-sub">Friday route: The Rat → Kinda Nice / Shenanigans → San Antonios → The DL (open till 4 AM)</span>
+        </div>
+        <div class="card-actions" style="padding-top:0;">
+          <button class="action-btn primary" type="button" onclick="focusVenue('fri', 'the-dl')">📍 Map</button>
+          <a class="action-btn" data-apple-link="the-dl" href="https://maps.apple.com/?q=The+DL&ll=40.71862,-73.98928&address=95+Delancey+St,New+York,NY+10002" target="_blank" rel="noopener">Apple Maps ↗</a>
+          <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=The+DL+95+Delancey+St+New+York+NY+10002" target="_blank" rel="noopener">Google Maps ↗</a>
+        </div>
+      </div>
     </section>
 
     <!-- ==================== FRIDAY SECTION ==================== -->
@@ -784,18 +832,18 @@
       <div class="day-header">
         <div>
           <h2>Friday, December 4</h2>
-          <p class="day-sub">Anchored in DUMBO (7–10 PM) → South Williamsburg (~10:15 PM–1 AM) → Late-night pivot (12–4 AM)</p>
+          <p class="day-sub">Route tonight: DUMBO (The Rat) → Williamsburg (Kinda Nice / Shenanigans) → LES (San Antonios) → <strong>The DL (Now)</strong></p>
         </div>
       </div>
 
       <div class="anchor-strip">
         <div class="anchor-card">
           <div class="anchor-top">
-            <span class="anchor-step">Stop 1 · 7:00–10:00 PM</span>
+            <span class="anchor-step">Stop 1 · Done</span>
             <button class="action-btn" type="button" onclick="focusAnchor('fri', 'the-rat')">📍 Map</button>
           </div>
           <h3>The Rat NYC — The Battle of the Titty</h3>
-          <p>68-117 Jay St, DUMBO (F train to York St). Comedy + Rage Against the Machine cover band benefit. Doors 6:30 PM.</p>
+          <p>68-117 Jay St, DUMBO (F train to York St). Comedy + Rage Against the Machine cover band benefit. 7:00–10:00 PM.</p>
           <div class="card-actions">
             <a class="action-btn primary" href="https://www.simpletix.com/e/the-battle-of-the-titty-a-comedy-rock-bene-tickets-300854" target="_blank" rel="noopener">Event Page ↗</a>
             <a class="action-btn" data-apple-link="the-rat" href="https://maps.apple.com/?q=The+Rat+NYC&ll=40.70285,-73.98683&address=68+Jay+St,Brooklyn,NY+11201" target="_blank" rel="noopener">Apple Maps ↗</a>
@@ -805,16 +853,41 @@
 
         <div class="anchor-card">
           <div class="anchor-top">
-            <span class="anchor-step">Stop 2 · ~10:15 PM–1:00 AM</span>
+            <span class="anchor-step">Stop 2 · Done</span>
             <button class="action-btn" type="button" onclick="focusAnchor('fri', 'kinda-nice')">📍 Map</button>
           </div>
           <h3>Kinda Nice &amp; Shenanigans (Friend’s Bar)</h3>
-          <p>168 Borinquen Pl, South Williamsburg (~10–12 min Uber from DUMBO). Cocktail bar upstairs + basement dive-dance bar (2000s hits &amp; disco, $5 Medalla Lites).</p>
-          <div class="callout">⏰ Hours heads-up: Kinda Nice closes at <strong>12:00 AM</strong>; Shenanigans basement closes at <strong>1:00 AM</strong>—great launchpad before pivoting to a 4 AM spot.</div>
+          <p>168 Borinquen Pl, South Williamsburg. Cocktail bar upstairs + basement dive-dance bar (2000s hits &amp; disco, $5 Medalla Lites).</p>
           <div class="card-actions">
             <a class="action-btn primary" href="https://www.kindanicebk.com/shenanigans" target="_blank" rel="noopener">Menu &amp; Hours ↗</a>
             <a class="action-btn" data-apple-link="kinda-nice" href="https://maps.apple.com/?q=Kinda+Nice&ll=40.71066,-73.95332&address=168+Borinquen+Pl,Brooklyn,NY+11211" target="_blank" rel="noopener">Apple Maps ↗</a>
             <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=Kinda+Nice+168+Borinquen+Pl+Brooklyn+NY+11211" target="_blank" rel="noopener">Google Maps ↗</a>
+          </div>
+        </div>
+
+        <div class="anchor-card">
+          <div class="anchor-top">
+            <span class="anchor-step">Stop 3 · Done (~12:45–3 AM)</span>
+            <button class="action-btn" type="button" onclick="focusVenue('fri', 'san-antonios')">📍 Map</button>
+          </div>
+          <h3>San Antonios</h3>
+          <p>247 Eldridge St, LES. Medellín Fridays reggaeton/perreo party until 3:00 AM close.</p>
+          <div class="card-actions">
+            <a class="action-btn" data-apple-link="san-antonios" href="https://maps.apple.com/?q=San+Antonios&ll=40.72283,-73.98977&address=247+Eldridge+St,New+York,NY+10002" target="_blank" rel="noopener">Apple Maps ↗</a>
+            <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=San+Antonios+247+Eldridge+St+New+York+NY+10002" target="_blank" rel="noopener">Google Maps ↗</a>
+          </div>
+        </div>
+
+        <div class="anchor-card" style="border-color: rgba(255, 62, 127, 0.55); background: linear-gradient(135deg, rgba(255, 62, 127, 0.16), rgba(17, 19, 32, 0.95));">
+          <div class="anchor-top">
+            <span class="anchor-step" style="background: var(--reggaeton); color: #fff;">🔴 Stop 4 · Now (Till 4 AM)</span>
+            <button class="action-btn" type="button" onclick="focusVenue('fri', 'the-dl')">📍 Map</button>
+          </div>
+          <h3>The DL (2nd-Floor Reggaeton Lounge)</h3>
+          <p>95 Delancey St, LES (at Ludlow). Final Friday stop — nonstop reggaeton &amp; rooftop open till 4:00 AM.</p>
+          <div class="card-actions">
+            <a class="action-btn" data-apple-link="the-dl" href="https://maps.apple.com/?q=The+DL&ll=40.71862,-73.98928&address=95+Delancey+St,New+York,NY+10002" target="_blank" rel="noopener">Apple Maps ↗</a>
+            <a class="action-btn" href="https://www.google.com/maps/search/?api=1&query=The+DL+95+Delancey+St+New+York+NY+10002" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
         </div>
       </div>
@@ -1037,6 +1110,8 @@
         address: '95 Delancey St, New York, NY 10002',
         coords: [40.71862, -73.98928],
         days: ['fri', 'sat'],
+        visitedFri: true,
+        currentStop: true,
         category: 'reggaeton',
         tags: ['reggaeton', 'hiphop'],
         friDistance: '~7–10 min Uber across Williamsburg Bridge',
@@ -1083,6 +1158,7 @@
         address: '247 Eldridge St, New York, NY 10002',
         coords: [40.72283, -73.98977],
         days: ['fri', 'sat'],
+        visitedFri: true,
         category: 'reggaeton',
         tags: ['reggaeton'],
         friDistance: '~7–10 min Uber across Williamsburg Bridge',
@@ -1974,7 +2050,7 @@
       });
       map.addAnnotations(anchorList);
 
-      // Dashed route line DUMBO -> Kinda Nice on Friday
+      // Dashed route line DUMBO -> Kinda Nice -> San Antonios -> The DL on Friday
       if (day === 'fri') {
         const routeStyle = new mapkit.Style({
           strokeColor: COLORS.anchor,
@@ -1982,10 +2058,14 @@
           strokeOpacity: 0.85,
           lineDash: [6, 8]
         });
+        const sanAnt = VENUES.find(v => v.id === 'san-antonios');
+        const theDl = VENUES.find(v => v.id === 'the-dl');
         const route = new mapkit.PolylineOverlay(
           [
             new mapkit.Coordinate(ANCHORS['the-rat'].coords[0], ANCHORS['the-rat'].coords[1]),
-            new mapkit.Coordinate(ANCHORS['kinda-nice'].coords[0], ANCHORS['kinda-nice'].coords[1])
+            new mapkit.Coordinate(ANCHORS['kinda-nice'].coords[0], ANCHORS['kinda-nice'].coords[1]),
+            new mapkit.Coordinate(sanAnt.coords[0], sanAnt.coords[1]),
+            new mapkit.Coordinate(theDl.coords[0], theDl.coords[1])
           ],
           { style: routeStyle }
         );
@@ -2139,6 +2219,11 @@
         const recBadge = v.recommendedBy
           ? `<span class="badge rec">★ ${v.recommendedBy} Rec</span>`
           : '';
+        const visitedBadge = v.currentStop && day === 'fri'
+          ? `<span class="badge reggaeton">🔴 Here Now</span>`
+          : v.visitedFri
+            ? `<span class="badge special">✅ Visited Fri Night</span>`
+            : '';
         const warnBadge = v.doorWarn
           ? `<span class="badge warn">⚠️ Strict Door</span>`
           : '';
@@ -2167,6 +2252,7 @@
 
             <div class="badges">
               <span class="badge ${v.category}">${categoryLabel(v.category)}</span>
+              ${visitedBadge}
               ${entryBadge}
               ${singleDayBadge}
               ${recBadge}
