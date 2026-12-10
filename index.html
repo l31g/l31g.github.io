@@ -3,18 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noai, noimageai">
   <meta name="description" content="Personal website of Luis E. P. — links to LinkedIn, GitHub, Google Scholar, and resume.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f9fafb' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='28' letter-spacing='-1'%3ELP%3C/text%3E%3C/svg%3E">
   <title>Luis E. P.</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --border-hover: #9ca3af;
+      --hover-bg: #f3f4f6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d12;
+        --surface: #13161f;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #232836;
+        --border-hover: #4b5563;
+        --hover-bg: #1b202d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 380px;
+    }
+    h1 {
+      margin: 0 0 24px;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.96rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    a:hover {
+      background: var(--hover-bg);
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+    a:focus-visible {
+      background: var(--hover-bg);
+      border-color: var(--border-hover);
+      outline: 2px solid var(--border-hover);
+      outline-offset: 2px;
+    }
+    .arrow {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-
-<h1>Luis E. P.</h1>
-
-<p><a href="https://www.linkedin.com/in/l31gle">LinkedIn</a></p>
-<p><a href="https://scholar.google.com/citations?user=tbSb1zcAAAAJ">Google Scholar</a></p>
-<p><a href="https://github.com/l31g/l31g.github.io/raw/master/lep-resume.pdf">Resume</a></p>
-<p><a href="https://github.com/l31g">GitHub</a></p>
-<p><a href="https://gitlab.com/l31g">GitLab</a></p>
-
+  <main>
+    <h1>Luis E. P.</h1>
+    <nav aria-label="Links">
+      <a href="https://www.linkedin.com/in/l31gle" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="https://scholar.google.com/citations?user=tbSb1zcAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="/lep-resume.pdf">Resume <span class="arrow" aria-hidden="true">PDF</span></a>
+      <a href="https://github.com/l31g" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="https://gitlab.com/l31g" target="_blank" rel="noopener noreferrer">GitLab <span class="arrow" aria-hidden="true">↗</span></a>
+    </nav>
+  </main>
 </body>
 </html>
